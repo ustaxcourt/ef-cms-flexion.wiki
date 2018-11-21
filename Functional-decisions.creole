@@ -1,5 +1,0 @@
-# Tables
-
-* Default sort order oldest cases to newest 
-
-# Notes
