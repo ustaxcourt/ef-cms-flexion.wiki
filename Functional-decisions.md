@@ -1,6 +1,6 @@
 # Tables
 
-* Default sort order of Docket Record tables is oldest case to newest 
+* Default sort order of work queues is oldest case to newest 
 
 
 # Docket number 
