@@ -14,7 +14,6 @@
 
 # Statuses
 *External users should never see cases statuses
-
 *Statuses = General Docket, ?more?
 
 # Case detail page 
