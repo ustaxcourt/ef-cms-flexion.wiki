@@ -13,7 +13,7 @@
 * Need a confirm action as an intermediary step between hitting "send" and actual send
 
 # Statuses
-*External users should never see cases statuses
+* External users should never see cases statuses
 *Statuses = General Docket, ?more?
 
 # Case detail page 
