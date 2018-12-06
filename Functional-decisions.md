@@ -6,17 +6,18 @@
 
 # Docket number 
 
-* Do not display leading zeros in docket number 
+* Do not display leading zeros in docket number or URL
 * Searching docket number does not require leading zeros 
 
 # Service of documents
 * Need a confirm action as an intermediary step between hitting "send" and actual send
 
 # Statuses
-* External users should never see cases statuses
+* External users (petitioner, practitioner, IRS attorney) should never see cases statuses
 * Statuses = General Docket, ?more?
 
 # Case detail page 
+* Served options are "Respondent" "Petitioner" or "All parties" 
 
 
  
