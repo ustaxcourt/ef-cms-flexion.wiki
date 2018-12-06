@@ -9,12 +9,12 @@
 * Do not display leading zeros in docket number 
 * Searching docket number does not require leading zeros 
 
-# Service of Documents
+# Service of documents
 * Need a confirm action as an intermediary step between hitting "send" and actual send
 
 # Statuses
 * External users should never see cases statuses
-*Statuses = General Docket, ?more?
+* Statuses = General Docket, ?more?
 
 # Case detail page 
 
