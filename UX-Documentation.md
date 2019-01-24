@@ -18,3 +18,6 @@ https://docs.google.com/spreadsheets/d/1Hh7xMlnW87ospse50CWlwnGBrifrINeCyR2a8E--
 
 # Content document
 
+This tracks all reusable microcopy and content (error messages, system warnings, etc.) to ensure consistency throughout the system. 
+
+https://docs.google.com/spreadsheets/d/1lDbnSUwi85e-nQ7o1sNLpj2vzRFiTSeav5u3B3z_SZ4/edit?usp=sharing
