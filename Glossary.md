@@ -1,7 +1,10 @@
+## A
 * **Activity Log** - cumulative log of all user-initiated activities in a case, including new filings, message forwarding (to/from users), edits made by users, and status changes 
 
 * **Audit Log** - cumulative log of all activity in a case, including user and system generated changes, filings, message forwarding, edits, status changes. 
 
+## B
+## C
 * **Case** - A dispute between two parties, in our case the petitioner and the IRS, that must be resolved by a judge
 
 * **Case Detail Page** - Lists details about the case, such as docket number due dates, messages as well as documents associated with the case.
@@ -12,7 +15,7 @@
 
 * **Case - Level Pending Messages** - Messages that have been added to a case but not yet reviewed by the intended recipient.
 
-
+## D
 * **Docket Record Tab** - Displays on the Case Detail page. The Docket Record tab is one of two tabs on the page, the other being Case Information. The Docket Record tab displays a list of documents that have been filed in a case. 
 
 
@@ -21,9 +24,29 @@
 * **Document Info tab** - Displays document information such as notice and case type, date of notice, years and amounts of deficiency.
 
 * **Document Pending Messages tab** - Displays pending and completed messages. Users can switch between the Pending and Completed messages view.
+## E
+## F
+## G
+## H
+## I
+## J
+## K
+## L
+## M
+## N
+## O
 
+## P
 * **Petition** - The case-initiating document containing the petition form and IRS notice(s) submitted by the petitioner or practitioner and recorded as an entry in the Docket Record. 
 
+## Q
+## R
+## S
+## T
+## U
+## V
+
+## W
 * **Work Queue** - List that displays all open work items for a user
 1. Section Work Queue - Displays work items for a section, such as petition or docket
 2. Inbox - Work items that have been received
@@ -34,5 +57,7 @@
 1. Message Thread - Message thread related to a specific work item
 2. Completed Work Item / Message Thread - Message  - A work items that has been read
 
-
+## X
+## Y
+## Z
 
