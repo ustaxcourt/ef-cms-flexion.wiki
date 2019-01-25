@@ -24,15 +24,15 @@
 
 * **Petition** - The case-initiating document containing the petition form and IRS notice(s) submitted by the petitioner or practitioner and recorded as an entry in the Docket Record. 
 
-* **Work Queue**
-1. Section Work Queue - Displays work items for a section, such as 
+* **Work Queue** - List that displays all open work items for a user
+1. Section Work Queue - Displays work items for a section, such as petition or docket
 2. Inbox - Work items that have been received
 3. Sent Box - Work items that have been sent
 
 
-* **Work Item | Message** 
+* **Work Item | Message** - A pending message associated with a document, initiated when a new document is uploaded by a party or when a message is sent by an internal court user
 1. Message Thread - Message thread related to a specific work item
-2. Completed Work Item / Message Thread - Message 
+2. Completed Work Item / Message Thread - Message  - A work items that has been read
 
 
 
