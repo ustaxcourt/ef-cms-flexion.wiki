@@ -6,4 +6,8 @@
 
 * **Case Detail Page** - The page in the system that lists details about the case, such as docket number due dates, messages as well as documents associated with the case.
 
-![Case Detail Page](https://drive.google.com/open?id=1PVyPYZ0VUNS5UCJDdwBX6Xkb14Xq6hk_)
+![Case Detail Page Image](https://drive.google.com/file/d/1PVyPYZ0VUNS5UCJDdwBX6Xkb14Xq6hk_/view?usp=sharing)
+
+* **Case Information Tab** - A tab that displays on the Case Detail page. The Case Information tab is one of two tabs on the page, the other being Docket Record. The Case Information tab displays petition details such as Case Type, Case Procedure, Trial Information. It also displays Party Information.
+
+
