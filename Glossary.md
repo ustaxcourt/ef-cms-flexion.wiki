@@ -25,14 +25,14 @@
 * **Petition** - The case-initiating document containing the petition form and IRS notice(s) submitted by the petitioner or practitioner and recorded as an entry in the Docket Record. 
 
 * **Work Queue**
-Section Work Queue 
-Inbox 
-Sent Box 
+1. Section Work Queue 
+2. Inbox 
+3. Sent Box 
 
 
 * **Work Item | Message** 
-Message Thread 
-Completed Work Item / Message Thread 
+1. Message Thread 
+2. Completed Work Item / Message Thread 
 
 
 
