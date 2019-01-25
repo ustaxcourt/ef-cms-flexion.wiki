@@ -4,10 +4,35 @@
 
 * **Case** - A dispute between two parties, in our case the petitioner and the IRS, that must be resolved by a judge
 
-* **Case Detail Page** - The page in the system that lists details about the case, such as docket number due dates, messages as well as documents associated with the case.
+* **Case Detail Page** - Lists details about the case, such as docket number due dates, messages as well as documents associated with the case.
 
 ![Case Detail Page Image](https://drive.google.com/file/d/1PVyPYZ0VUNS5UCJDdwBX6Xkb14Xq6hk_/view?usp=sharing)
 
-* **Case Information Tab** - A tab that displays on the Case Detail page. The Case Information tab is one of two tabs on the page, the other being Docket Record. The Case Information tab displays petition details such as Case Type, Case Procedure, Trial Information. It also displays Party Information.
+* **Case Information Tab** - Displays on the Case Detail page. The Case Information tab is one of two tabs on the page, the other being Docket Record. The Case Information tab displays petition details such as Case Type, Case Procedure, Trial Information. It also displays Party Information.
+
+* **Case- Level Pending Messages** - Messages that  
+
+
+* **Docket Record Tab** - Displays on the Case Detail page. The Docket Record tab is one of two tabs on the page, the other being Case Information. The Docket Record tab displays a list of documents that have been filed in a case. 
+
+
+* **Document Detail Page**
+
+* **Document Info Tab**
+
+* **Document Pending Messages Tab** 
+
+* **Petition** - The case-initiating document containing the petition form and IRS notice(s) submitted by the petitioner or practitioner and recorded as an entry in the Docket Record. 
+
+* **Work Queue**
+Section Work Queue 
+Inbox 
+Sent Box 
+
+
+* **Work Item | Message** 
+Message Thread 
+Completed Work Item / Message Thread 
+
 
 
