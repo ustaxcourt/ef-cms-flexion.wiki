@@ -10,29 +10,29 @@
 
 * **Case Information Tab** - Displays on the Case Detail page. The Case Information tab is one of two tabs on the page, the other being Docket Record. The Case Information tab displays petition details such as Case Type, Case Procedure, Trial Information. It also displays Party Information.
 
-* **Case- Level Pending Messages** - Messages that  
+* **Case - Level Pending Messages** - Messages that have been added to a case but not yet reviewed by the intended recipient.
 
 
 * **Docket Record Tab** - Displays on the Case Detail page. The Docket Record tab is one of two tabs on the page, the other being Case Information. The Docket Record tab displays a list of documents that have been filed in a case. 
 
 
-* **Document Detail Page**
+* **Document Detail Page** - Displays details for a specific document, including document type and all messages related to the document. Also displays Date Filed, Filed By, the docket record and the document in .pdf form.
 
-* **Document Info Tab**
+* **Document Info tab** - Displays document information such as notice and case type, date of notice, years and amounts of deficiency.
 
-* **Document Pending Messages Tab** 
+* **Document Pending Messages tab** - Displays pending and completed messages. Users can switch between the Pending and Completed messages view.
 
 * **Petition** - The case-initiating document containing the petition form and IRS notice(s) submitted by the petitioner or practitioner and recorded as an entry in the Docket Record. 
 
 * **Work Queue**
-1. Section Work Queue 
-2. Inbox 
-3. Sent Box 
+1. Section Work Queue - Displays work items for a section, such as 
+2. Inbox - Work items that have been received
+3. Sent Box - Work items that have been sent
 
 
 * **Work Item | Message** 
-1. Message Thread 
-2. Completed Work Item / Message Thread 
+1. Message Thread - Message thread related to a specific work item
+2. Completed Work Item / Message Thread - Message 
 
 
 
