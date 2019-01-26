@@ -18,7 +18,6 @@
 ## D
 * **Docket Record Tab** - Displays on the Case Detail page. The Docket Record tab is one of two tabs on the page, the other being Case Information. The Docket Record tab displays a list of documents that have been filed in a case. 
 
-
 * **Document Detail Page** - Displays details for a specific document, including document type and all messages related to the document. Also displays Date Filed, Filed By, the docket record and the document in .pdf form.
 
 * **Document Info tab** - Displays document information such as notice and case type, date of notice, years and amounts of deficiency.
@@ -51,7 +50,6 @@
 1. Section Work Queue - Displays work items for a section, such as petition or docket
 2. Inbox - Work items that have been received
 3. Sent Box - Work items that have been sent
-
 
 * **Work Item | Message** - A pending message associated with a document, initiated when a new document is uploaded by a party or when a message is sent by an internal court user
 1. Message Thread - Message thread related to a specific work item
