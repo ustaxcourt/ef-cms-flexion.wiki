@@ -14,7 +14,7 @@ https://www.lucidchart.com/invitations/accept/3548e4bf-2677-43ba-9707-c8ee797381
 
 This documents the different system roles and what people in those roles can see and do. One tab details functional permission-based features, while the other details what metadata each role can see within the case detail. 
 
-https://docs.google.com/spreadsheets/d/1Hh7xMlnW87ospse50CWlwnGBrifrINeCyR2a8E--9wg/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1QcYdz7UY91JJAPNjpMPLHUAtNoHccQbtiL1hJBvHGdo/edit?usp=sharing
 
 # Content document
 
