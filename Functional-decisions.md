@@ -22,5 +22,7 @@
 # Success and error messages
 * Always appear at the top of the screen, under the Case detail page header (docket number) with user always scrolled back to the top
 
+# User Views 
 
+* Case information that is displayed for each user types is documented here: https://docs.google.com/spreadsheets/d/1QcYdz7UY91JJAPNjpMPLHUAtNoHccQbtiL1hJBvHGdo/edit?usp=sharing
  
