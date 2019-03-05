@@ -22,6 +22,7 @@
 
 # Case detail page 
 * Served options are "Respondent" "Petitioner" or "All parties" 
+* Updates to case metadata are immediately visible on the Case Detail page when information is saved 
 
 # Success and error messages
 * Always appear at the top of the screen, under the Case detail page header (docket number) with user always scrolled back to the top
