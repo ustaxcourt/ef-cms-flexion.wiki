@@ -9,6 +9,10 @@
 * Do not display leading zeros in docket number or URL
 * Searching docket number does not require leading zeros 
 
+# Case Caption 
+* When case is created, the case caption is automatically generated based on party type and party contact information
+* Upon case creation, the link between party type and contact info and the case caption is broken and the caption must be manually edited from the Case Detail or Document Detail pages 
+
 # Service of documents
 * Need a confirm action as an intermediary step between hitting "send" and actual send
 
@@ -26,3 +30,6 @@
 
 * Case information that is displayed for each user types is documented here: https://docs.google.com/spreadsheets/d/1QcYdz7UY91JJAPNjpMPLHUAtNoHccQbtiL1hJBvHGdo/edit?usp=sharing
  
+# Docket Record table 
+* Docket record entries are in chronological order of the date they were filed/completed 
+* Docket entries initiated during petition QC are added to the docket record upon "Serve to IRS" 
