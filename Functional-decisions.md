@@ -34,4 +34,5 @@
 # Docket Record table 
 * Docket record entries are in chronological order of the date they were filed/completed 
 * Docket entries initiated during petition QC are added to the docket record upon "Serve to IRS" 
-* Docket entries are editable by internal users at any time during the case 
+* Docket entries can be edited by internal users at any time during the case 
+* Docket entries can be deleted by internal users
