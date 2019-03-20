@@ -54,3 +54,17 @@
 * Docket entries initiated during petition QC are added to the docket record upon "Serve to IRS" 
 * Docket entries can be edited by internal users at any time during the case 
 * Docket entries can be deleted by internal users
+
+# Document Detail Page 
+### Document Info Tab 
+* For the Petition document, the Document Info tab should be visible only when the case is in the following statuses: 
+  * New - Fields are editable 
+  * Batched for IRS - Fields are read-only 
+  * Recalled - Fields are editable 
+In all other case statuses, the Document Info tab should be hidden 
+
+# Messages 
+### Petition creation message (the message thread created when the petition is uploaded)
+* When the case status is changed to Batched for IRS, the petition creation message should be hidden from the pending messages on the Case Detail page, but is visible under In Progress on the Document Detail page
+* When the case status is changed to Recalled, the petition creation message thread is visible on the case detail pending messages and under In Progress on the Document Detail page, and in the recalling user's inbox and section queue 
+* When the batch process runs and case status is updated to General Docket, the petition creation message thread is completed, and is visible on the Completed tab on the Document Detail page
