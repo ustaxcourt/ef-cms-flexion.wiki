@@ -5,6 +5,8 @@
 
 ## B
 ## C
+* **Caption** — See "case caption."
+
 * **Case** - A dispute between two parties, in our case the petitioner and the IRS, that must be resolved by a judge
 
 * **Case Caption** - The name of the party bringing the case, e.g. "Carol Williams, Petitioner," "Mark Taylor, Incompetent, Debra Thomas, Next Friend, Petitioner," or "Estate of Test Taxpayer, Deceased, Petitioner." This is the first half of the case title.
@@ -47,7 +49,7 @@
 ## S
 ## T
 
-* **Title** - See "Case Title."
+* **Title** - See "case title."
 
 ## U
 ## V
