@@ -1,11 +1,13 @@
 ## A
 * **Activity Log** - cumulative log of all user-initiated activities in a case, including new filings, message forwarding (to/from users), edits made by users, and status changes 
 
-* **Audit Log** - cumulative log of all activity in a case, including user and system generated changes, filings, message forwarding, edits, status changes. 
+* **Audit Log** - Cumulative log of all activity in a case, including user and system generated changes, filings, message forwarding, edits, status changes. 
 
 ## B
 ## C
 * **Case** - A dispute between two parties, in our case the petitioner and the IRS, that must be resolved by a judge
+
+* **Case Caption** - The name of the party bringing the case, e.g. "Carol Williams, Petitioner," "Mark Taylor, Incompetent, Debra Thomas, Next Friend, Petitioner," or "Estate of Test Taxpayer, Deceased, Petitioner." This is the first half of the case title.
 
 * **Case Detail Page** - Lists details about the case, such as docket number due dates, messages as well as documents associated with the case.
 
@@ -14,6 +16,8 @@
 * **Case Information Tab** - Displays on the Case Detail page. The Case Information tab is one of two tabs on the page, the other being Docket Record. The Case Information tab displays petition details such as Case Type, Case Procedure, Trial Information. It also displays Party Information.
 
 * **Case - Level Pending Messages** - Messages that have been added to a case but not yet reviewed by the intended recipient.
+
+* **Case Title** - The description of the party bringing the case against the IRS, formatted as e.g. "John Hernandez, Petitioner v. Commissioner of Internal Revenue, Respondent". See also: "Case Caption."
 
 ## D
 * **Docket Record Tab** - Displays on the Case Detail page. The Docket Record tab is one of two tabs on the page, the other being Case Information. The Docket Record tab displays a list of documents that have been filed in a case. 
@@ -42,6 +46,9 @@
 ## R
 ## S
 ## T
+
+* **Title** - See "Case Title."
+
 ## U
 ## V
 
