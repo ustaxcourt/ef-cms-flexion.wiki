@@ -13,7 +13,7 @@
 # Case Caption 
 
 * When case is created, the case caption is automatically generated based on party type and party contact information
-* Upon case creation, the link between party type and contact info and the case caption is broken and the caption must be manually edited from the Case Detail or Document Detail pages 
+* Upon case creation, the link between party type and contact info and the case caption is broken and the caption must be manually edited from the Case Detail or Document Detail pages - changing the party type will no longer update the caption
 
 
 # Service of documents
@@ -24,7 +24,7 @@
 # Statuses
 
 * External users (petitioner, practitioner, IRS attorney) should never see cases statuses
-* Statuses = General Docket, ?more?
+* Statuses = New, Batched for IRS, Recalled, General Docket, ?more?
 
 
 # Orders
@@ -41,6 +41,8 @@
 # Success and error messages
 
 * Always appear at the top of the screen, under the Case detail page header (docket number) with user always scrolled back to the top
+* Include summary of what's happened as well as instructions or messages about what to do next
+* All success and error messages have the manual "dismiss" action EXCEPT validation errors, which disappear after the action has been re-tried and no more errors exist
 
 
 # User Views 
