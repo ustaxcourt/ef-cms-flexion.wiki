@@ -1,0 +1,16 @@
+# Voice & Tone
+
+When communicating to the public, we want to maintain a friendly, direct tone. Break things down into pieces and steps as much as possible. Simplify legalese into more plain language and known terminology, except when law or Court policies dictate specific language must be used. 
+
+Use plain language for error messages, alerts, and instructions so users can clearly understand what is happening.
+
+# Style Guide
+
+- Generally follows AP style 
+- Use Title case for headers, buttons, and field labels
+- Use MM/DD/YYYY for dates
+- Use contractions whenever possible
+- Spell out "number" or use "No" as abbreviation
+- Use serial/Oxford commas
+- Display dollar amounts with decimals ($60.00)
+- Time displayed as 3:45 pm ET 
