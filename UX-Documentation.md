@@ -27,3 +27,7 @@ https://docs.google.com/spreadsheets/d/1lDbnSUwi85e-nQ7o1sNLpj2vzRFiTSeav5u3B3z_
 Conducting usability testing with pro se petitioners (public) on the Start a Case form design and user flow.
 
 https://docs.google.com/presentation/d/1E4MJ4y6lf7C2DkACHvBEubtRdfGCJBsyZ83qDNzXZdo/edit?usp=sharing
+
+# Docket clerk external filing workflow
+
+https://www.lucidchart.com/invitations/accept/df72e54d-c1fb-4d14-9e97-4230b620c2a6
