@@ -1,3 +1,8 @@
+# Access
+* Public-facing pages will be optimized for smaller screens and be fully accessible (tested with screenreaders, keyboard navigation, etc)
+* Internal Court pages will not be tested on smaller screens as their access is limited to laptops or desktops and will only be minimally tested for full accessibility (de-prioritized due to shortened timeframe for MVP)
+* Internal Court pages will be optimized only for Google Chrome, as internal users will be told to access it this way (to eliminate timely cross-browser testing for MVP) 
+
 # Tables
 
 * Default sort order of work queues is oldest case (on top) to newest 
