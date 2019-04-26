@@ -22,7 +22,9 @@
 * **Case Title** - The description of the party bringing the case against the IRS, formatted as e.g. "John Hernandez, Petitioner v. Commissioner of Internal Revenue, Respondent". See also: "Case Caption."
 
 ## D
-* **Docket Section**  Group of employees within the court that acts as quality and traffic control for all party filings and court-issued documents. Sometimes referred to simply as "Docket." 
+* **Docket Number** - A identification number assigned to a USTC case; made up of a string of numbers and letters that represent certain case attributes.
+
+* **Docket Section** - Group of employees within the court that acts as quality and traffic control for all party filings and court-issued documents. Sometimes referred to simply as "Docket." 
 * **Docket Record Tab** - Displays on the Case Detail page. The Docket Record tab is one of two tabs on the page, the other being Case Information. The Docket Record tab displays a list of documents that have been filed in a case. 
 
 * **Document Detail Page** - Displays details for a specific document, including document type and all messages related to the document. Also displays Date Filed, Filed By, the docket record and the document in .pdf form.
