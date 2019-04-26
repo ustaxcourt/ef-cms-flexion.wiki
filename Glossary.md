@@ -53,11 +53,13 @@
 
 ## Q
 ## R
+* **Respondent** A defendant in a lawsuit. In our case, always the IRS. 
 ## S
-* ** Serve** - To deliver a document in a formal manner. Every time a party in a case files a document, it is served to all other parties in the case. 
+* **Serve** - To deliver a document in a formal manner. Every time a party in a case files a document, it is served to all other parties in the case. 
 ## T
 
 * **Title** - See "case title."
+* **Trial Session** - A period of time (one week) in which a USTC judge and trail clerk will visit a city (trial location) and hold trial for cases. 
 
 ## U
 ## V
