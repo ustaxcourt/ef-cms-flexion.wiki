@@ -22,6 +22,7 @@
 * **Case Title** - The description of the party bringing the case against the IRS, formatted as e.g. "John Hernandez, Petitioner v. Commissioner of Internal Revenue, Respondent". See also: "Case Caption."
 
 ## D
+* **Docket Section**  Group of employees within the court that acts as quality and traffic control for all party filings and court-issued documents. Sometimes referred to simply as "Docket." 
 * **Docket Record Tab** - Displays on the Case Detail page. The Docket Record tab is one of two tabs on the page, the other being Case Information. The Docket Record tab displays a list of documents that have been filed in a case. 
 
 * **Document Detail Page** - Displays details for a specific document, including document type and all messages related to the document. Also displays Date Filed, Filed By, the docket record and the document in .pdf form.
@@ -31,6 +32,8 @@
 * **Document Pending Messages tab** - Displays pending and completed messages. Users can switch between the Pending and Completed messages view.
 ## E
 ## F
+* **File** - verb. In our case, to submit a document to the court.
+* **Filings** noun. Documents that have been submitted to the court. 
 ## G
 ## H
 ## I
@@ -42,11 +45,16 @@
 ## O
 
 ## P
-* **Petition** - The case-initiating document containing the petition form and IRS notice(s) submitted by the petitioner or practitioner and recorded as an entry in the Docket Record. 
+* **Petition** - The case-initiating document containing the petition form and IRS notice(s) submitted by the petitioner or practitioner and recorded as an entry in the Docket Record.
+* **Petitions Section** - Group of employees within the court that handles all incoming petitions. Sometimes referred to simply as "Petitions." 
+* **Practitioner** - An attorney who submits a petition on behalf of a petitioner and represents the petitioner in the case.
+* **Pro-Se Petitioner** - A citizen who submits a petition to the court without legal representation.
+
 
 ## Q
 ## R
 ## S
+* ** Serve** - To deliver a document in a formal manner. Every time a party in a case files a document, it is served to all other parties in the case. 
 ## T
 
 * **Title** - See "case title."
