@@ -48,7 +48,7 @@
 
 # Docket Record 
 * Default sort for docket record is oldest activity to newest (chronological) - this is what court users need for their workflows
-* Filed By columns display order for multiple parties is Petitioner, Petitioner Counsel, Respondent 
+* Filed By columns display order for multiple parties is Petitioner, Petitioner Counsel & Respondent 
 * Document title link is active for internal and external users. For internal users, link opens the Document Detail page. For external users, link opens the document PDF. Public users do not have access to the link.
 * Docket entries initiated during petition QC are added to the docket record upon "Serve to IRS" 
 * Docket entries can be edited by internal users at any time during the case 
@@ -56,6 +56,8 @@
 * Request for Place of Trial is listed as an event docket entry with no document link if the place of trial was entered as metadata. If a paper Request for Place of Trial document is received, the docket entry contains a document link
 * A new docket entry is created upon submission of an external document 
 
+## Document Title (Docket Record) 
+* Order of docket entry information: [Concatenated Document Title] [Additional Line 1 (C/S 04/17/2019) (Exhibit(s)) (Attachment(s)) (Objection) (Lodged) Additional Line 2 
 
 # Case detail page 
 
@@ -80,7 +82,7 @@
 * Need a confirm action as an intermediary step between hitting "send" and actual send
 
 
-# Statuses
+# Case Statuses
 
 * External users (petitioner, practitioner, IRS attorney) should never see cases statuses
 * Full list of case statuses can be found here https://docs.google.com/document/d/1qhxASEKuzcPp99rTfCVkYbi6hVKS1pPPIgn5MvEWFPM/edit?usp=sharing
@@ -117,3 +119,21 @@ In all other case statuses, the Document Info tab should be hidden
 * When the case status is changed to Batched for IRS, the initial petition message should be hidden from the pending messages on the Case Detail page, but is visible under In Progress on the Document Detail page
 * When the case status is changed to Recalled, the initial petition message thread is visible on the case detail pending messages and under In Progress on the Document Detail page, and in the recalling user's inbox and section queue 
 * When the batch process runs and case status is updated to General Docket, the petition message thread is completed, and is visible on the Completed tab on the Document Detail page
+* Messages are indicated by a blue outline, which is visible when the page is accessed by clicking on that message from the Messages Inbox. 
+
+# External Filings 
+
+## Inclusions 
+* If Certificate of Service is included, it displays on docket entry as C/S MM/DD/YY
+
+## Objections 
+* Objection questions is required for all documents in the Motions category, Motion to Withdraw Counsel, Motion to Withdraw as Counsel, and Application to Take Deposition
+
+## Supporting Documents 
+* A supporting document (Affidavit, Brief, Declaration, Memorandum, Unsworn Declaration under Penalty of Perjury) may be filed in conjunction with a primary document OR as a standalone document filing 
+* Supporting documents filed with a primary document or secondary document create a separate docket entry when submitted 
+* Order of docket entries when multiple documents are filed together: Primary Document, Primary Supporting Document, Secondary Document, Secondary Supporting Document 
+
+# Add Docket Entries - Internal Paper Filings 
+* Supporting documents inherit the date received, filing status, filing parties for their parent document 
+* Document type select component - user can enter in the event code or document title; matching event codes should be listed first in results 
