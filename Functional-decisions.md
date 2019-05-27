@@ -4,6 +4,8 @@
 * Internal Court pages will be optimized only for Google Chrome, as internal users will be told to access it this way (to eliminate timely cross-browser testing for MVP) 
 
 # Messages 
+* Default sort order of messages is oldest case (on top) to newest 
+
 ## Unread messages
 * When a new message is received, a closed envelope icon is displayed next to the Messages link in the header 
 * Total number of unread messages is displayed next to the My Messages page title 
@@ -17,7 +19,9 @@
 ## Sent messages 
 * Sent messages are visible in the Sent box for (7 days??)
 
-# Document QC 
+# Document QC
+* Default sort order of work queues is oldest case (on top) to newest  
+
 ## Unread items 
 * Unread document QC items are indicated by bold text (Document title) and a document icon 
 * Documents are considered “read” when the user clicks on the item into the Document Detail page from their Document QC inbox  
@@ -42,12 +46,19 @@
 * Docket Section Document QC inbox is visible to all court users except the Petitions Section. Court users outside of the Docket section see a variation of the Docket Document QC inbox 
 
 
-
-# Tables
-
-* Default sort order of work queues is oldest case (on top) to newest 
+# Docket Record 
 * Default sort for docket record is oldest activity to newest (chronological) - this is what court users need for their workflows
+* Filed By columns display order for multiple parties is Petitioner, Petitioner Counsel, Respondent 
+* Document title link is active for internal and external users. For internal users, link opens the Document Detail page. For external users, link opens the document PDF. Public users do not have access to the link.
+* Docket entries initiated during petition QC are added to the docket record upon "Serve to IRS" 
+* Docket entries can be edited by internal users at any time during the case 
+* Docket entries can be deleted by internal users
+* Request for Place of Trial is listed as an event docket entry with no document link if the place of trial was entered as metadata. If a paper Request for Place of Trial document is received, the docket entry contains a document link
+* A new docket entry is created upon submission of an external document 
 
+
+# Case Information (Case Detail Page)
+* 
 
 # Docket number 
 
@@ -69,7 +80,7 @@
 # Statuses
 
 * External users (petitioner, practitioner, IRS attorney) should never see cases statuses
-* Statuses = New, Batched for IRS, Recalled, General Docket, ?more?
+* Full list of case statuses can be found here https://docs.google.com/document/d/1qhxASEKuzcPp99rTfCVkYbi6hVKS1pPPIgn5MvEWFPM/edit?usp=sharing
 
 
 # Orders
@@ -94,13 +105,6 @@
 
 * Case information that is displayed for each user types is documented here: https://docs.google.com/spreadsheets/d/1QcYdz7UY91JJAPNjpMPLHUAtNoHccQbtiL1hJBvHGdo/edit?usp=sharing
  
-
-# Docket Record table 
-
-* Docket record entries are in chronological order of the date they were filed/completed 
-* Docket entries initiated during petition QC are added to the docket record upon "Serve to IRS" 
-* Docket entries can be edited by internal users at any time during the case 
-* Docket entries can be deleted by internal users
 
 # Document Detail Page 
 ### Document Info Tab 
