@@ -8,7 +8,7 @@
 
 ## Unread messages
 * When a new message is received, a closed envelope icon is displayed next to the Messages link in the header 
-* Total number of unread messages is displayed next to the My Messages page title 
+* Total number of unread messages is displayed next to the My Messages page title_ 
 * Unread messages are indicated by bold text (Document Title) and a closed envelope icon 
 * Messages are considered “read” when the user clicks on the item into the Document Detail page from their ## Messages inbox  
 * Section Messages inbox does not indicate unread messages 
