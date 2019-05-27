@@ -57,8 +57,11 @@
 * A new docket entry is created upon submission of an external document 
 
 
-# Case Information (Case Detail Page)
-* 
+# Case detail page 
+
+* Served options are "Respondent" "Petitioner" or "All parties" 
+* Updates to case metadata are immediately visible on the Case Detail page when information is saved 
+
 
 # Docket number 
 
@@ -88,12 +91,6 @@
 * Order not required if STIN is absent from paper petitions
 
 
-# Case detail page 
-
-* Served options are "Respondent" "Petitioner" or "All parties" 
-* Updates to case metadata are immediately visible on the Case Detail page when information is saved 
-
-
 # Success and error messages
 
 * Always appear at the top of the screen, under the Case detail page header (docket number) with user always scrolled back to the top
@@ -114,8 +111,9 @@
   * Recalled - Fields are editable 
 In all other case statuses, the Document Info tab should be hidden 
 
-# Messages 
-### Petition creation message (the message thread created when the petition is uploaded)
-* When the case status is changed to Batched for IRS, the petition creation message should be hidden from the pending messages on the Case Detail page, but is visible under In Progress on the Document Detail page
-* When the case status is changed to Recalled, the petition creation message thread is visible on the case detail pending messages and under In Progress on the Document Detail page, and in the recalling user's inbox and section queue 
-* When the batch process runs and case status is updated to General Docket, the petition creation message thread is completed, and is visible on the Completed tab on the Document Detail page
+### Document Detail - Messages 
+* All messages include options to View History, Complete, and Sent EXCEPT for the initial petition message, which does not have the option to Complete or Send 
+* The initial petition message is completed when the petition is served to the IRS 
+* When the case status is changed to Batched for IRS, the initial petition message should be hidden from the pending messages on the Case Detail page, but is visible under In Progress on the Document Detail page
+* When the case status is changed to Recalled, the initial petition message thread is visible on the case detail pending messages and under In Progress on the Document Detail page, and in the recalling user's inbox and section queue 
+* When the batch process runs and case status is updated to General Docket, the petition message thread is completed, and is visible on the Completed tab on the Document Detail page
