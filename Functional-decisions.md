@@ -5,6 +5,11 @@
 
 # Messages 
 * Default sort order of messages is oldest case (on top) to newest 
+## Message Flow 
+* Message comes into Individual and Section Inbox  and always displays the message text
+* Clerk takes action on message (send or complete) and message moves to Sent tab for both Individual and Section
+* Open messages appear in In Progress Messages on case detail page
+* All messages for a document appear in Document detail page in either In Progress or Complete tabs 
 
 ## Unread messages
 * When a new message is received, a closed envelope icon is displayed next to the Messages link in the header 
@@ -19,8 +24,38 @@
 ## Sent messages 
 * Sent messages are visible in the Sent box for (7 days??)
 
+## Messages Icons 
+* If Unread - Bold with blue envelope icon
+* If High Priority - Red exclamation point
+* If High Priority and Unread - Red exclamation point and bold
+
 # Document QC
 * Default sort order of work queues is oldest case (on top) to newest  
+## QC Flow for Petitions 
+* Petition comes in (automatic or paper scan), shows in Section Inbox and unassigned
+* Petition gets assigned to clerk, shows up in clerk’s Inbox
+* Petition gets batched for IRS, moves from Inbox to Backed for IRS tab
+* Petition batch gets sent to IRS automatically once a day, moves to Served tab
+* No system message is created (nothing shows on case detail under “In progress”) 
+## QC Flow for Docket 
+* Document comes in, shows in Section Inbox and unassigned
+* Document gets assigned to clerk, shows up in clerk’s Inbox
+* Clerk performs QC action, document is moved to Processed tab
+* No system message is created (nothing shows on case detail under “In progress”) 
+
+## QC Icons 
+### Petitions
+* If Unread - Bold with blue paper icon
+* If Recalled - Red clock icon
+* If Recalled and Unread - Red clock icon and bold
+* If Batched for IRS - Yellow clock
+* If Unassigned - Yellow question mark
+
+### Docket
+* If Unread - Bold with blue paper icon
+* If High Priority - Red exclamation point (could be shown in Inbox or Processed tab) 
+* If High Priority and Unread - Red exclamation point and bold
+* If Unassigned - Yellow question mark
 
 ## Unread items 
 * Unread document QC items are indicated by bold text (Document title) and a document icon 
