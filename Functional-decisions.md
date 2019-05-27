@@ -3,6 +3,46 @@
 * Internal Court pages will not be tested on smaller screens as their access is limited to laptops or desktops and will only be minimally tested for full accessibility (de-prioritized due to shortened timeframe for MVP)
 * Internal Court pages will be optimized only for Google Chrome, as internal users will be told to access it this way (to eliminate timely cross-browser testing for MVP) 
 
+# Messages 
+## Unread messages
+* When a new message is received, a closed envelope icon is displayed next to the Messages link in the header 
+* Total number of unread messages is displayed next to the My Messages page title 
+* Unread messages are indicated by bold text (Document Title) and a closed envelope icon 
+* Messages are considered “read” when the user clicks on the item into the Document Detail page from their ## Messages inbox  
+* Section Messages inbox does not indicate unread messages 
+
+## High Priority 
+* Messages tagged as High Priority by their sender appear at the top of the inbox and are indicated with a red exclamation icon 
+
+## Sent messages 
+* Sent messages are visible in the Sent box for (7 days??)
+
+# Document QC 
+## Unread items 
+* Unread document QC items are indicated by bold text (Document title) and a document icon 
+* Documents are considered “read” when the user clicks on the item into the Document Detail page from their Document QC inbox  
+* Section Document QC inbox does not indicate unread messages 
+
+## High Priority 
+* High priority document QC items are indicated with a red exclamation icon 
+* Any document filed in a case that is calendared for trial, hearing, pretrial conference or oral status reports should automatically be tagged as high-priority. The high-priority items should be further prioritized by trial/hearing date. Closest trial/hearing date first then second closest etc.
+
+## Other Indicators 
+* Unassigned document QC items are indicated with a yellow question mark icon 
+* Recalled petitions are indicated with a red clock icon 
+* Petitions batched for the IRS are indicated with a yellow clock icon  
+
+## Petitions 
+* All new petition filings appear in the Petitions Section Document QC
+* Petitions with the case status "Batched for IRS" are displayed in the Batched for IRS tab of the Petitions Document QC 
+* Petitions that have been served to the IRS appear in the Served tab of the Petitions Document QC 
+
+## Docket 
+* All new external filings after the Petition is served to IRS appear in the Docket Section Document QC 
+* Docket Section Document QC inbox is visible to all court users except the Petitions Section. Court users outside of the Docket section see a variation of the Docket Document QC inbox 
+
+
+
 # Tables
 
 * Default sort order of work queues is oldest case (on top) to newest 
