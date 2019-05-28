@@ -31,6 +31,7 @@
 
 # Document QC
 * Default sort order of work queues is oldest case (on top) to newest  
+
 ## QC Flow for Petitions 
 * Petition comes in (automatic or paper scan), shows in Section Inbox and unassigned
 * Petition gets assigned to clerk, shows up in clerk’s Inbox
@@ -53,13 +54,13 @@
 * If Unassigned - Yellow question mark
 
 ### Docket
-* If Unread - Bold with blue paper icon
+* If Unread - Bold with closed envelope icon
 * If High Priority - Red exclamation point (could be shown in Inbox or Processed tab) 
 * If High Priority and Unread - Red exclamation point and bold
 * If Unassigned - Yellow question mark
 
 ## Unread items 
-* Unread document QC items are indicated by bold text (Document title) and a document icon 
+* Unread document QC items are indicated by bold text (Document title) and a closed envelope icon 
 * Documents are considered “read” when the user clicks on the item into the Document Detail page from their Document QC inbox  
 * Section Document QC inbox does not indicate unread messages 
 
