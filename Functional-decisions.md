@@ -37,6 +37,7 @@
 * Petition gets batched for IRS, moves from Inbox to Backed for IRS tab
 * Petition batch gets sent to IRS automatically once a day, moves to Served tab
 * No system message is created (nothing shows on case detail under “In progress”) 
+
 ## QC Flow for Docket 
 * Document comes in, shows in Section Inbox and unassigned
 * Document gets assigned to clerk, shows up in clerk’s Inbox
@@ -45,7 +46,7 @@
 
 ## QC Icons 
 ### Petitions
-* If Unread - Bold with blue paper icon
+* If Unread - Bold with closed envelope icon
 * If Recalled - Red clock icon
 * If Recalled and Unread - Red clock icon and bold
 * If Batched for IRS - Yellow clock
