@@ -1,3 +1,5 @@
+Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_glossary.htm
+
 ## A
 * **Activity Log** - cumulative log of all user-initiated activities in a case, including new filings, message forwarding (to/from users), edits made by users, and status changes 
 
@@ -57,7 +59,8 @@
 ## R
 * **Respondent** A defendant in a lawsuit. In our case, always the IRS. 
 ## S
-* **Serve** - To deliver a document in a formal manner. Every time a party in a case files a document, it is served to all other parties in the case. 
+* **Serve** - To deliver a document in a formal manner. Every time a party in a case files a document, it is served to all other parties in the case.
+* **Stipulated Decision** - 
 ## T
 
 * **Title** - See "case title."
