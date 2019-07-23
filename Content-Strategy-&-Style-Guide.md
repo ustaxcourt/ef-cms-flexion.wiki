@@ -8,7 +8,7 @@ Use plain language for error messages, alerts, and instructions so users can cle
 
 - Generally follows AP style 
 - Use Title case for headers, buttons, and field labels
-- Use MM/DD/YYYY for dates
+- Use MM/DD/YY for dates
 - Use contractions whenever possible
 - Spell out "number" or use "No" as abbreviation
 - Use serial/Oxford commas
