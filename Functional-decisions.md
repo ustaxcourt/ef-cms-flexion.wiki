@@ -188,3 +188,9 @@ In all other case statuses, the Document Info tab should be hidden
 **Date Received field**
 * populates the "Filed By" field on the docket record, Document Detail page, and both the Received and Filed dates on the cover sheet 
 * The message thread created when a document is uploaded is populated by the date/time the message was created in the system 
+
+# Deadlines 
+## Deadlines Report 
+* Defaulted to today's date 
+* Deadline table is sorted by docket number (oldest to newest) 
+* When date range is selected, table is sorted chronologically by due date, and then by docket number 
