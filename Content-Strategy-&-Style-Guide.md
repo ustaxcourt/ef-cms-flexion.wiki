@@ -7,7 +7,9 @@ Use plain language for error messages, alerts, and instructions so users can cle
 # Style Guide
 
 - Generally follows AP style 
-- Use Title case for headers, buttons, and field labels
+- Use Title case for headers (all) 
+- Use sentence case for field labels (all)
+- Use Title case for buttons 
 - Use MM/DD/YY for dates
 - Use contractions whenever possible
 - Spell out "number" or use "No" as abbreviation
