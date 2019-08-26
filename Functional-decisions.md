@@ -4,7 +4,7 @@
 * Internal Court pages will be optimized only for Google Chrome, as internal users will be told to access it this way (to eliminate timely cross-browser testing for MVP) 
 
 # Messages 
-* Default sort order of messages is newest to oldest  
+* Default sort order of messages is oldest to newest   
 ## Message Flow 
 * Message comes into Individual and Section Inbox and always displays the message text
 * When clerk forward a message (sent to), the message moves to Sent tab for both Individual and Section
@@ -20,31 +20,33 @@
 * Section Messages inbox does not indicate unread messages 
 
 ## High Priority 
-* Messages tagged as High Priority by their sender appear at the top of the inbox and are indicated with a red exclamation icon 
+* Messages tagged as High Priority by their sender appear at the top of the inbox and are indicated with a red exclamation icon (not implemented yet) 
 
 ## Sent messages 
-* Sent messages are visible in the Sent box for (7 days??)
+* Sent messages are visible in the Sent box for 7 days
 
 ## Messages Icons 
 * If Unread - Bold with blue envelope icon
-* If High Priority - Red exclamation point
-* If High Priority and Unread - Red exclamation point and bold
+* If High Priority - Red exclamation point (not implemented yet) 
+* If High Priority and Unread - Red exclamation point and bold (not implemented yet) 
 
 # Document QC
-* Default sort order of work queues is oldest case (on top) to newest  
+* Default sort order of work queues is oldest to newest 
 
 ## QC Flow for Petitions 
-* Petition comes in (automatic or paper scan), shows in Section Inbox and unassigned
-* Petition gets assigned to clerk, shows up in clerk’s Inbox
-* Petition gets batched for IRS, moves from Inbox to Backed for IRS tab
-* Petition batch gets sent to IRS automatically once a day, moves to Served tab
-* No system message is created (nothing shows on case detail under “In progress”) 
+* Petition is filed electronically, shows in Section Inbox and as unassigned
+* Petition gets assigned to clerk, shows up in clerk’s Inbox, and in Section Inbox with clerk assigned
+* Petition gets batched for IRS, moves from Inbox to Backed for IRS tab (Individual and Section)
+* Petition batch gets sent to IRS automatically once a day, moves to Served tab (individual and Section)
 
 ## QC Flow for Docket 
-* Document comes in, shows in Section Inbox and unassigned
-* Document gets assigned to clerk, shows up in clerk’s Inbox
-* Clerk performs QC action, document is moved to Processed tab
-* No system message is created (nothing shows on case detail under “In progress”) 
+* All new external filings after the Petition is served to IRS appear in the Docket Section Document QC as unassigned
+* Document gets assigned to clerk, shows up in clerk’s Inbox and in Section Inbox as assigned to clerk
+* Clerk performs QC action, document is moved to Processed tab (not implemented)
+
+
+## Docket Section Document QC - View for Other Court Users  
+* Docket Section Document QC inbox is visible to all court users except the Petitions Section. Court users outside of the Docket section see a variation of the Docket Document QC inbox 
 
 ## QC Icons 
 ### Petitions
@@ -56,9 +58,9 @@
 
 ### Docket
 * If Unread - Bold with closed envelope icon
-* If High Priority - Red exclamation point (could be shown in Inbox or Processed tab) 
-* If High Priority and Unread - Red exclamation point and bold
-* If Unassigned - Yellow question mark
+* If High Priority - Red exclamation point (could be shown in Inbox or Processed tab) (not implemented yet)
+* If High Priority and Unread - Red exclamation point and bold (not implemented yet)
+* If Unassigned - Yellow question mark 
 
 ## Unread items 
 * Unread document QC items are indicated by bold text (Document title) and a closed envelope icon 
@@ -66,26 +68,12 @@
 * Section Document QC inbox does not indicate unread messages 
 
 ## High Priority 
-* High priority document QC items are indicated with a red exclamation icon 
-* Any document filed in a case that is calendared for trial, hearing, pretrial conference or oral status reports should automatically be tagged as high-priority. The high-priority items should be further prioritized by trial/hearing date. Closest trial/hearing date first then second closest etc.
-
-## Other Indicators 
-* Unassigned document QC items are indicated with a yellow question mark icon 
-* Recalled petitions are indicated with a red clock icon 
-* Petitions batched for the IRS are indicated with a yellow clock icon  
-
-## Petitions 
-* All new petition filings appear in the Petitions Section Document QC
-* Petitions with the case status "Batched for IRS" are displayed in the Batched for IRS tab of the Petitions Document QC 
-* Petitions that have been served to the IRS appear in the Served tab of the Petitions Document QC 
-
-## Docket 
-* All new external filings after the Petition is served to IRS appear in the Docket Section Document QC 
-* Docket Section Document QC inbox is visible to all court users except the Petitions Section. Court users outside of the Docket section see a variation of the Docket Document QC inbox 
+* High priority document QC items are indicated with a red exclamation icon (not implemented yet)
+* Any document filed in a case that is calendared for trial, hearing, pretrial conference or oral status reports should automatically be tagged as high-priority. The high-priority items should be further prioritized by trial/hearing date. Closest trial/hearing date first then second closest etc. (not implemented yet)
 
 
 # Docket Record 
-* Default sort for docket record is oldest activity to newest (chronological) - this is what court users need for their workflows
+* Default sort for docket record is oldest activity to newest (chronological) 
 * Filed By columns display order for multiple parties is Petitioner, Petitioner Counsel & Respondent 
 * Document title link is active for internal and external users. For internal users, link opens the Document Detail page. For external users, link opens the document PDF. Public users do not have access to the link.
 * Docket entries initiated during petition QC are added to the docket record upon "Serve to IRS" 
