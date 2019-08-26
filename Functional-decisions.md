@@ -4,16 +4,17 @@
 * Internal Court pages will be optimized only for Google Chrome, as internal users will be told to access it this way (to eliminate timely cross-browser testing for MVP) 
 
 # Messages 
-* Default sort order of messages is oldest case (on top) to newest 
+* Default sort order of messages is newest to oldest  
 ## Message Flow 
-* Message comes into Individual and Section Inbox  and always displays the message text
-* Clerk takes action on message (send or complete) and message moves to Sent tab for both Individual and Section
+* Message comes into Individual and Section Inbox and always displays the message text
+* When clerk forward a message (sent to), the message moves to Sent tab for both Individual and Section
+* When clerk completes, the message, it is not visible in the Sent tab, but will display on the Document Detail > Completed Messages 
 * Open messages appear in In Progress Messages on case detail page
 * All messages for a document appear in Document detail page in either In Progress or Complete tabs 
 
 ## Unread messages
 * When a new message is received, a closed envelope icon is displayed next to the Messages link in the header 
-* Total number of unread messages is displayed next to the My Messages page title_ 
+* Total number of unread messages is displayed next to the My Messages page title
 * Unread messages are indicated by bold text (Document Title) and a closed envelope icon 
 * Messages are considered “read” when the user clicks on the item into the Document Detail page from their ## Messages inbox  
 * Section Messages inbox does not indicate unread messages 
