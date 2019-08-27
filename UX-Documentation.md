@@ -22,12 +22,21 @@ This tracks all reusable microcopy and content (error messages, system warnings,
 
 https://docs.google.com/spreadsheets/d/1lDbnSUwi85e-nQ7o1sNLpj2vzRFiTSeav5u3B3z_SZ4/edit?usp=sharing
 
-# Research report for petitioner usability testing Feb 2019
+# Research reports
+## Petitioner usability testing Feb 2019
 
 Conducting usability testing with pro se petitioners (public) on the Start a Case form design and user flow.
 
 https://docs.google.com/presentation/d/1E4MJ4y6lf7C2DkACHvBEubtRdfGCJBsyZ83qDNzXZdo/edit?usp=sharing
 
-# Docket clerk external filing workflow
+## Petition Clerk - Petition QC Usability Testing 
+https://drive.google.com/open?id=1a3el4zlM0P_sXDZXt75-krHRBW92XVAn24etA0tcCDE
 
-https://www.lucidchart.com/invitations/accept/df72e54d-c1fb-4d14-9e97-4230b620c2a6
+## Practitioner Interviews / Usability Testing 
+https://drive.google.com/open?id=1HcjhQ3_nKtgIR-9hh8uqKMS4yB02XGwznEKfFrx6SyA
+
+## Judge Interviews (June 2019)
+https://drive.google.com/open?id=1M7bfay6S2hbcgVYlQce_dqUr1DQc2EHVUVue_jcnyg8
+
+## IRS Interview (June 2019) 
+
