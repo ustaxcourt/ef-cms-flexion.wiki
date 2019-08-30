@@ -1,0 +1,16 @@
+## Petitioner
+petitioner1@example.com
+
+## Petitions clerk
+petitionsclerk1@example.com
+
+## Docket Clerk
+docketclerk1@example.com 
+
+## Practitioner
+practitioner1@example.com 
+
+## Sr Attorney
+seniorattorney1@example.com 
+
+## Judge
