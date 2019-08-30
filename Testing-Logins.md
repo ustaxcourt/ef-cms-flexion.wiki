@@ -17,3 +17,4 @@ seniorattorney1@example.com
 
 ### Judge
 judgeArmen@example.com
+judge1@example.com
