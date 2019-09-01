@@ -4,7 +4,9 @@
 * Internal Court pages will be optimized only for Google Chrome, as internal users will be told to access it this way (to eliminate timely cross-browser testing for MVP) 
 
 # Messages 
-* Default sort order of messages is oldest to newest   
+* Inbox - oldest to newest - Filed date 
+* Sent - newest to oldest by Sent Date
+
 ## Message Flow 
 * Message comes into Individual and Section Inbox and always displays the message text
 * When clerk forward a message (sent to), the message moves to Sent tab for both Individual and Section
@@ -31,7 +33,12 @@
 * If High Priority and Unread - Red exclamation point and bold (not implemented yet) 
 
 # Document QC
-* Default sort order of work queues is oldest to newest 
+* Docket:
+  * Batched - Filed date - oldest to newest 
+  * Served - Served date - newest to oldest
+* Petitions: 
+  * In Progress  - Filed date  - oldest to newest
+  * Processed  - newest to oldest (based on processed time)
 
 ## QC Flow for Petitions 
 * Petition is filed electronically, shows in Section Inbox and as unassigned
