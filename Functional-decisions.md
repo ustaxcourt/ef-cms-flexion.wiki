@@ -146,7 +146,7 @@
 # User Views 
 
 * Case information that is displayed for each user types is documented here: https://docs.google.com/spreadsheets/d/1QcYdz7UY91JJAPNjpMPLHUAtNoHccQbtiL1hJBvHGdo/edit?usp=sharing
- 
+* Care Of line is considered part of the Address field set 
 
 # Document Detail Page 
 ### Document Info Tab 
