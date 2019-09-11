@@ -133,7 +133,13 @@
 
 # Orders
 
-* Order not required if STIN is absent from paper petitions
+* Orders can be created by a Petitions clerk
+* A draft order does not appear on the docket record; it only displays in the Draft Documents tab for the case
+* Edit orders is only for internal court users (Docket Clerk, Petitions Clerk, Attorney, Judge)
+* Court user can edit and save an in-progress order
+* Any court user can review an in-progress order that was created by another court user (preview PDF)
+* Court user can save an in-progress order, return at a later date, continue drafting the order and save again
+* Court user can change data that they previously entered in their draft order
 
 
 # Success and error messages
