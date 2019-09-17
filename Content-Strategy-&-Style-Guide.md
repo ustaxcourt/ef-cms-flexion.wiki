@@ -16,3 +16,4 @@ Use plain language for error messages, alerts, and instructions so users can cle
 - Use serial/Oxford commas
 - Display dollar amounts with decimals ($60.00)
 - Time displayed as 3:45 pm ET 
+- Error messages should be clear directions of what the user needs to do e.g., "Enter state" or "Select trial city" without periods at the end
