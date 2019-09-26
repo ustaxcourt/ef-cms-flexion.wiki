@@ -141,6 +141,11 @@
 * Court user can save an in-progress order, return at a later date, continue drafting the order and save again
 * Court user can change data that they previously entered in their draft order
 
+# Orders Needed Summary
+
+* The Petitions Clerk can easily see and print a summary of all of the orders that need to be issued
+* Court users can return to the system at a later date and see the summary of orders
+* If petition is recalled and QC form edited the summary displays the updated list of orders
 
 # Success and error messages
 
