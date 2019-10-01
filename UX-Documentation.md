@@ -40,3 +40,6 @@ https://drive.google.com/open?id=1M7bfay6S2hbcgVYlQce_dqUr1DQc2EHVUVue_jcnyg8
 
 ## IRS Interview (June 2019) 
 https://docs.google.com/presentation/d/1ObiDlCBpEfe5RCL1xc-RRHzvg3N8R1TzpPZTvibtAn8/edit#slide=id.g545d2a632c_1_62
+
+## Core System Usability Testing (September 2019)
+https://drive.google.com/open?id=1dRmjUKiWYvdZAgxsXNvnXT_JGm8_H_PQey_u7oEIsVM
