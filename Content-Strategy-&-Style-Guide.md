@@ -10,6 +10,7 @@ Use plain language for error messages, alerts, and instructions so users can cle
 - Use Title case for headers (all) 
 - (**Exception**) - Use sentence case for headers in page-level success/alert/error messages. 
 - Use sentence case for field labels (all)
+- (**Exception**) - Use title case for document type and document titles 
 - Use Title case for buttons 
 - Use MM/DD/YY for dates
 - Use contractions whenever possible
