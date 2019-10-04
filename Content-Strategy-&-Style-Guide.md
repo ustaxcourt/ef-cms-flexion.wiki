@@ -8,6 +8,7 @@ Use plain language for error messages, alerts, and instructions so users can cle
 
 - Generally follows AP style 
 - Use Title case for headers (all) 
+- (**Exception**) - Use sentence case for headers in page-level success/alert/error messages. 
 - Use sentence case for field labels (all)
 - Use Title case for buttons 
 - Use MM/DD/YY for dates
