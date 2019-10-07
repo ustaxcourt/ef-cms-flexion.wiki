@@ -50,6 +50,7 @@
 * All new external filings after the Petition is served to IRS appear in the Docket Section Document QC as unassigned
 * Document gets assigned to clerk, shows up in clerk’s Inbox and in Section Inbox as assigned to clerk
 * Clerk performs QC action, document is moved to Processed tab (not implemented)
+* Clerk may sign the pdf
 
 
 ## Docket Section Document QC - View for Other Court Users  
