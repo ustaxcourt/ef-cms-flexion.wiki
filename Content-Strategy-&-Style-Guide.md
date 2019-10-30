@@ -19,3 +19,8 @@ Use plain language for error messages, alerts, and instructions so users can cle
 - Display dollar amounts with decimals ($60.00)
 - Time displayed as 3:45 pm ET 
 - Error messages should be clear directions of what the user needs to do e.g., "Enter state" or "Select trial city" without periods at the end
+
+#### Printable PDFs 
+- H1 - US Tax Court - Times,24 pt
+- H2 - Times, 20 pt
+- Body font - Helvetica , 10 pt
