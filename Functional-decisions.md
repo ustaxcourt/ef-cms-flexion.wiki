@@ -222,3 +222,10 @@ In all other case statuses, the Document Info tab should be hidden
 * User selects which existing trial session they want the case to be added to 
 * Case is added with priority to the Eligible List for the selected trial session 
 * Can be added to a case in the requested trial location OR any trial location 
+
+#### Assigned Judges 
+* Case is assigned to a judge at all times 
+* New, Batched for IRS, Recalled, General Docket (Not At Issue), General Docket - At Issue- Ready for Trial cases are assigned to the Chief Judge 
+* Other case statuses are assigned to a selected judge
+* The assigned judge and the trial session judge do not have to be same (although they normally will be)
+* Chief Judge role is not tied to a user login - a judge acting in the Chief Judge capacity can have cases assigned to them as their judge user login and have cases assigned to the Chief Judge role 
