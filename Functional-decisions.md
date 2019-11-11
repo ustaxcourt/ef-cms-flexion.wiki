@@ -134,13 +134,19 @@
 
 # Orders
 
-* Orders can be created by a Petitions clerk
+* Orders can be created by internal user 
 * A draft order does not appear on the docket record; it only displays in the Draft Documents tab for the case
-* Edit orders is only for internal court users (Docket Clerk, Petitions Clerk, Attorney, Judge)
+* Edit orders is only for internal court users 
 * Court user can edit and save an in-progress order
 * Any court user can review an in-progress order that was created by another court user (preview PDF)
 * Court user can save an in-progress order, return at a later date, continue drafting the order and save again
 * Court user can change data that they previously entered in their draft order
+
+## Orders - Add / Edit Docket Entry 
+* Docket clerk can view "Add Docket Entry" button on draft order page 
+* Docket clerk can add a docket entry for the court-issued document 
+* Add Docket Entry screen for court-issued documents prepopulates the selected document type 
+* Docket clerk saves the order but does not serve, at that point it appears on the docket record and is no longer in draft documents tab. Docket clerk clicks into it and goes to the Edit Docket Entry screen. Any other internal user clicks into it and goes to a doc detail page where they see just the PDF and messages. 
 
 # Orders Needed Summary
 
