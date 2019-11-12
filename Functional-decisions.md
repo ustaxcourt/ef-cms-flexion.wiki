@@ -42,9 +42,11 @@
 
 ## QC Flow for Petitions 
 * Petition is filed electronically, shows in Section Inbox and as unassigned
+* Petition can also be sent in via paper, Petition’s clerk enters the data sent by petitioner
 * Petition gets assigned to clerk, shows up in clerk’s Inbox, and in Section Inbox with clerk assigned
 * Petition gets batched for IRS, moves from Inbox to Backed for IRS tab (Individual and Section)
 * Petition batch gets sent to IRS automatically once a day, moves to Served tab (individual and Section)
+* Once Petition batch gets sent to IRS a message is automatically generated and sent to the petition’s clerk informing them that they have a petition confirmation ready to be printed for a paper filer.
 
 ## QC Flow for Docket 
 * All new external filings after the Petition is served to IRS appear in the Docket Section Document QC as unassigned
@@ -55,7 +57,9 @@
 * Docket clerk can complete document QC and come back to make edits as needed later.
 * On view of document after QC is completed users will be able to see who completed the QC and when it was preformed on the document detail page.
 * Clerk may sign the pdf
-
+* while QCing a document, if document name, COS, Filed vs Lodged are changed, and/or add additional information 1 is added a notice of docket change is added to the docket record and a new coversheet is created to go on top of the old coversheet on the updated document.
+* Once a Document has been Qc’d the docket clerk’s name and date the document was QC’d will display on the document info page.
+* While QCing a page the docket clerk’s name can check a checkbox on the document info page to add to the pending report (if it is not motions, Order to Show Cause, Proposed Stipulated Decision, which are automatically tracked)
 
 ## Docket Section Document QC - View for Other Court Users  
 * Docket Section Document QC inbox is visible to all court users except the Petitions Section. Court users outside of the Docket section see a variation of the Docket Document QC inbox 
@@ -78,6 +82,7 @@
 * Unread document QC items are indicated by bold text (Document title) and a closed envelope icon 
 * Documents are considered “read” when the user clicks on the item into the Document Detail page from their Document QC inbox  
 * Section Document QC inbox does not indicate unread messages 
+* A document that has not been QC'd line will be bold and there will be a red star icon next to the docket record on the docket page
 
 ## High Priority 
 * High priority document QC items are indicated with a red exclamation icon (not implemented yet)
