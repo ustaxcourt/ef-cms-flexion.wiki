@@ -246,6 +246,11 @@ In all other case statuses, the Document Info tab should be hidden
 
 # Calendar 
 
+## Editing Trial Session 
+* Trial session details can be edited anytime before the Start Date of the session 
+* Trial session can be deleted before the calendar has been set ; cannot be deleted once calendar is set 
+
+
 ## Setting a Case for Trial 
 ### Option 1 - Case is included in Eligible Cases list for an existing trial session 
 * Cases with the status of "General Docket (At Issue) - Ready for Trial" with no blocks or pending items, will be included in the list of Eligible Cases for an existing trial session in the requested trial location 
