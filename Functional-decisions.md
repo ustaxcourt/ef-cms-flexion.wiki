@@ -295,3 +295,8 @@ In all other case statuses, the Document Info tab should be hidden
 * If only one match, search result is still displayed in table (does not go directly to Case Detail) 
 * If more than one match, displayed in order of relevancy (determined by elasticsearch) 
 * Results include any names that are included in the case caption (may not be the "petitioner")  
+
+# Sealed Cases 
+* Docket clerk / clerk of court roles only have access to seal a case 
+* Sealed case is not visible in public search by name 
+* Sealed case is visible by public docket number search - with only docket number displayed 
