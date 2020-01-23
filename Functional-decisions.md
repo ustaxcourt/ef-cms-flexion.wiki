@@ -125,8 +125,6 @@
 
 
 # Paper Petitions 
-**Date Received/Filed by Date**
-* populates the "Filed By" field on the docket record, Document Detail page, and both the Received and Filed dates on the cover sheet 
 * The message thread created when a document is uploaded is populated by the date/time the message was created in the system 
 * Filed By Time = set to midnight EST 
 
@@ -136,6 +134,25 @@
 
 **Mailing date**
 * free text field for postmarked date, etc. - displays on coversheet 
+
+#### Received Date and Filing Date 
+**Paper**
+* When a court user is uploading a peper document, they're asked to put ina  received date. That received date entered should be saved as both the received date and the filed date or lodged date, depending on what the user selects.
+* Recieved date and filed date both show up on the cover sheet.
+* If the user then edits the date on the docket record (this story), the filed date or lodged date updates on the backend and a new cover sheet is generated that has the original received date and the new filed or lodged date.
+
+**Electronic**
+* The received date is automatically time stamped and that date on the backend should be both received and the filed or lodged date.
+* Received date and filed/lodged date both show up on the original cover sheet.
+* If the user then edits the date on the docket record (this story), the filed date or lodged date updates on the backend and a new cover sheet is generated that has the original received date and the new filed or lodged date.
+
+**Docket Record**
+* Both paper and electronic - date that shows on the docket record is the Filed Date (edited) 
+
+
+
+
+
 
 # Service of documents
 
@@ -229,10 +246,6 @@ In all other case statuses, the Document Info tab should be hidden
 
 # Add Docket Entries - Internal Paper Filings 
 * Document type select component - user can enter in the event code or document title; matching event codes should be listed first in results 
-
-**Date Received field**
-* populates the "Filed By" field on the docket record, Document Detail page, and both the Received and Filed dates on the cover sheet 
-* The message thread created when a document is uploaded is populated by the date/time the message was created in the system 
 
 **Mailing date**
 * free text field for postmarked date, etc. - displays on coversheet 
