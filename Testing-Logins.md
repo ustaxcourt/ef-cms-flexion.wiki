@@ -26,5 +26,8 @@ email: flexionustc@gmail.com
 pass: v@lu4werd!
 
 ## Petitioner 
-email: testpetitionerustc1@gmail.com
+email: flexionustc+petitioner@gmail.com
+pw- Testing1234$
+
+email: flexionustc+respondent@gmail.com
 pw- Testing1234$
