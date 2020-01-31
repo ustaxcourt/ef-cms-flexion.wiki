@@ -273,6 +273,11 @@ In all other case statuses, the Document Info tab should be hidden
 
 # Calendar 
 
+## Trial Session Statuses 
+* New Trial Session = trial session that has not been ‘set’
+* Open Trial Session = trial session that has been set and contains any “Open” cases independent of date 
+* Closed Trial Session = trial session with no “Open cases (all cases are inactive) independent of date
+
 ## Editing Trial Session 
 * Trial session details can be edited anytime before the Start Date of the session 
 * Trial session can be deleted before the calendar has been set ; cannot be deleted once calendar is set 
@@ -305,6 +310,10 @@ In all other case statuses, the Document Info tab should be hidden
 * Other case statuses are assigned to a selected judge
 * The assigned judge and the trial session judge do not have to be same (although they normally will be)
 * Chief Judge role is not tied to a user login - a judge acting in the Chief Judge capacity can have cases assigned to them as their judge user login and have cases assigned to the Chief Judge role 
+
+### Closing a Trial session 
+* When all cases on a trial session are moved to "Inactive" state, the trial session automatically becomes Closed and is displayed on the Closed tab 
+
 
 # Search
 * Can search by docket number or petitioner name
