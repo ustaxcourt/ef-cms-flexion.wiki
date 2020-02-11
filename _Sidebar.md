@@ -1,9 +1,9 @@
-* Messages 
+* [Messages](https://github.com/flexion/ef-cms/wiki/Messages) 
 * [Petitions](https://github.com/flexion/ef-cms/wiki/Petitions)
    * Create and QC paper case 
    * Electronic QC
    * Sent to IRS 
-* Docket 
+* [Docket ](https://github.com/flexion/ef-cms/wiki/Docket) 
    * QC document
    * Edit docket record
    * Adding docket entries 
@@ -13,7 +13,7 @@
       * Add Signatures 
       * Adding Docket Entries for Orders/Notices 
    * Upload PDF 
-* Create trial sessions 
+
 * Deadlines 
 * Reports
    * Blocked cases report
@@ -38,8 +38,8 @@
       * Judge's Download of Cases 
       * Judge's Notes 
 
-* Case Detail 
-  * Docket Record 
+* [Case Detail](https://github.com/flexion/ef-cms/wiki/Case-Detail) 
+  * [Docket Record](https://github.com/flexion/ef-cms/wiki/Docket-Record) 
   * Case Notes 
   * Editing Case Caption and Case Status
   * Assigned Judge 
