@@ -21,7 +21,7 @@
    * Pending report (system wide and docket specific - 2 reports) 
    * Trial session planning
 
-* Calendar/Trials 
+* [Calendar](https://github.com/flexion/ef-cms/wiki/Calendar) 
   * Create Trial Session 
   * QC of Eligible Cases 
   * Setting the Calendar 
