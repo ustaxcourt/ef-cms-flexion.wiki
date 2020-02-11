@@ -1,5 +1,5 @@
 * Messages 
-* Petitions
+* [Petitions](https://github.com/flexion/ef-cms/wiki/Petitions)
    * Create and QC paper case 
    * Electronic QC
    * Sent to IRS 
