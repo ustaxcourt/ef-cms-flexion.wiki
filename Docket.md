@@ -42,3 +42,7 @@
 
 ## Docket Section Document QC - View for Other Court Users  
 * Docket Section Document QC inbox is visible to all court users except the Petitions Section. Court users outside of the Docket section see a variation of the Docket Document QC inbox 
+
+# Add Docket Entries - Internal Paper Filings 
+* Document type select component - user can enter in the event code or document title; matching event codes should be listed first in results 
+
