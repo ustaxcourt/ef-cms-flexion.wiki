@@ -3,6 +3,15 @@
   * Inbox - oldest to newest by Received date 
   * Served - newest to oldest by Served date 
 
+## QC Icons 
+### Petitions
+* If Unread - Bold with closed envelope icon
+* If Recalled - Red clock icon
+* If Recalled and Unread - Red clock icon and bold
+* If Batched for IRS - Yellow clock
+* If Unassigned - Yellow question mark
+
+
 ## QC Flow for Petitions 
 ### Electronic petitions
 * Petition is filed electronically, shows in Section Inbox and as unassigned
