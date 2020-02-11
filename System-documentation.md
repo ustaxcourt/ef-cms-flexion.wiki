@@ -1,3 +1,27 @@
+* Messages 
+* Petitions
+   * Create and QC paper case 
+   * Electronic QC
+   * Sent to IRS 
+* Docket 
+   * QC document
+   * Edit docket record
+   * Adding docket entries 
+* Create order or notice
+* Draft documents 
+* Create trial sessions 
+* Reports
+   * Blocked cases report
+   * Deadlines
+   * Pending report (system wide and docket specific - 2 reports) 
+   * Trial session planning
+
+
+
+
+
+
+
 # Access
 * Public-facing pages will be optimized for smaller screens and be fully accessible (tested with screen readers, keyboard navigation, etc)
 * Public-facing pages that are loaded in non-Chrome browsers will see a message that the system is optimized for Chrome and to switch to that browser if possible
