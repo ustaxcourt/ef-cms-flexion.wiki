@@ -1,1 +1,15 @@
-.
+# Case detail page 
+
+* Updates to case metadata are immediately visible on the Case Detail page when information is saved 
+
+
+# Docket number 
+
+* Do not display leading zeros in docket number or URL
+* Searching docket number does not require leading zeros 
+
+
+# Case Caption 
+
+* When case is created, the case caption is automatically generated based on party type and party contact information
+* Upon case creation, the link between party type and contact info and the case caption is broken and the caption must be manually edited from the Case Detail or Document Detail pages - changing the party type will no longer update the caption
