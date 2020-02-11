@@ -13,7 +13,7 @@
       * Add Signatures 
       * Adding Docket Entries for Orders/Notices 
    * Upload PDF 
-
+* [Service](https://github.com/flexion/ef-cms/wiki/Service) 
 * Deadlines 
 * Reports
    * Blocked cases report
