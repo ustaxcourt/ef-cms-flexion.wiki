@@ -16,3 +16,25 @@
 * Petitions Clerk - Doc type only includes "O" event code 
 * Add Docket Entry screen for court-issued documents prepopulates the selected document type 
 * Docket clerk / Clerk of Court/ Petitions clerk saves the order but does not serve, at that point it appears on the docket record and is no longer in draft documents tab. Docket clerk clicks into it and goes to the Edit Docket Entry screen. Any other internal user clicks into it and goes to a doc detail page where they see just the PDF and messages. 
+
+## Serve Order 
+* Docket clerk / Clerk of Court/ Petitions Clerk only sees Serve to Parties button on Add Docket Entry (Court-Issued Doc) and Saved Docket Entry screen 
+
+**On serve (all electronic service)**
+* Navigates back to docket record 
+* Filed date displays as current date on docket record 
+* Served column displays with current date on record 
+* Parties column displays "B" on record 
+* Served stamp (Served or Entered and Served) is added to first page (bottom-center) of PDF 
+* Electronic service emails are sent to e-service parties 
+* Served date/time is displayed on Document Detail screen 
+
+**On serve (with paper service)**
+* Navigates to Print Paper Service Documents screen
+* Same functionality as above 
+
+# Orders Needed Summary
+
+* The Petitions Clerk can easily see and print a summary of all of the orders that need to be issued
+* Court users can return to the system at a later date and see the summary of orders
+* If petition is recalled and QC form edited the summary displays the updated list of orders
