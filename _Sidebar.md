@@ -15,7 +15,7 @@
    * Upload PDF 
 * [Service](https://github.com/flexion/ef-cms/wiki/Service) 
 * Deadlines 
-* Reports
+* [Reports](https://github.com/flexion/ef-cms/wiki/Reports)
    * Blocked cases report
    * Deadlines
    * Pending report (system wide and docket specific - 2 reports) 
