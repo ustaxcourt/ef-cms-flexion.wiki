@@ -25,3 +25,9 @@ Use plain language for error messages, alerts, and instructions so users can cle
 - H1 - US Tax Court - Times, 24 pt
 - H2 - Times, 20 pt
 - Body font - Helvetica, 10 pt
+
+# Success and error messages
+
+* Always appear at the top of the screen, under the Case detail page header (docket number) with user always scrolled back to the top
+* Include summary of what's happened as well as instructions or messages about what to do next
+* All success and error messages have the manual "dismiss" action EXCEPT validation errors, which disappear after the action has been re-tried and no more errors exist
