@@ -43,3 +43,5 @@
   * Case Notes 
   * Editing Case Caption and Case Status
   * Assigned Judge 
+
+* [Document Detail](https://github.com/flexion/ef-cms/wiki/Document-Detail)
