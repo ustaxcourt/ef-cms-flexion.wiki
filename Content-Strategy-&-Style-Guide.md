@@ -9,18 +9,19 @@ Use plain language for error messages, alerts, and instructions so users can cle
 - Generally follows AP style 
 - Use Title case for headers (all) 
 - (**Exception**) - Use sentence case for headers in page-level success/alert/error messages. 
-- Use sentence case for field labels (all)
+- Use sentence case for field labels and any other body copy content (all)
 - (**Exception**) - Use title case for document type and document titles 
 - Use Title case for buttons 
 - Use MM/DD/YY for dates
+- (**Exception**) - If date is part of concatenated document title, date is MM-DD-YYYY 
 - Use contractions whenever possible
 - Spell out "number" or use "No" as abbreviation
 - Use serial/Oxford commas
 - Display dollar amounts with decimals ($60.00)
 - Time displayed as 3:45 pm ET 
-- Error messages should be clear directions of what the user needs to do e.g., "Enter state" or "Select trial city" without periods at the end
+- Error messages should be clear directions/verb phrases of what the user needs to do e.g., "Enter state" or "Select trial city" without periods at the end
 
 #### Printable PDFs 
-- H1 - US Tax Court - Times,24 pt
+- H1 - US Tax Court - Times, 24 pt
 - H2 - Times, 20 pt
-- Body font - Helvetica , 10 pt
+- Body font - Helvetica, 10 pt
