@@ -5,7 +5,22 @@
   * In Progress  - oldest to newest by Filed date 
   * Processed  - newest to oldest by Filed date
 
+## QC Icons 
 
+### Docket
+* If Unread - Bold with closed envelope icon
+* If High Priority - Red exclamation point (could be shown in Inbox or Processed tab) (not implemented yet)
+* If High Priority and Unread - Red exclamation point and bold (not implemented yet)
+* If Unassigned - Yellow question mark 
+
+## Unread items 
+* Unread document QC items are indicated by bold text (Document title) and a closed envelope icon 
+* Total number of unread items is displayed next to the My Document QC page title
+* Documents are considered “read” when the user clicks on the item into the Document Detail page from their Document QC inbox  
+* Section Document QC inbox does not indicate unread messages 
+* Message count shown on Section QC should be number of TOTAL messages in box
+
+* A document that has not been QC'd line will be bold and there will be a red star icon next to the docket record on the docket page
 
 ## QC Flow for Docket 
 * All new external filings after the Petition is served to IRS appear in the Docket Section Document QC as unassigned
