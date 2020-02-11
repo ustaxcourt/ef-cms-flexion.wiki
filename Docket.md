@@ -22,6 +22,11 @@
 
 * A document that has not been QC'd line will be bold and there will be a red star icon next to the docket record on the docket page
 
+## High Priority QC Items 
+* High priority document QC items are indicated with a red exclamation icon and sorted at the top of the inbox 
+* Any document filed in a case that is calendared for trial, hearing, pretrial conference or oral status reports should automatically be tagged as high-priority. The high-priority items should be further prioritized by trial/hearing date. Closest trial/hearing date first then second closest etc.
+
+
 ## QC Flow for Docket 
 * All new external filings after the Petition is served to IRS appear in the Docket Section Document QC as unassigned
 * Document gets assigned to clerk, shows up in clerk’s Inbox and in Section Inbox as assigned to clerk
