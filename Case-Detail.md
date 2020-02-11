@@ -18,3 +18,8 @@
 
 * External users (petitioner, practitioner, IRS attorney) should never see cases statuses
 * Full list of case statuses can be found here https://docs.google.com/document/d/1qhxASEKuzcPp99rTfCVkYbi6hVKS1pPPIgn5MvEWFPM/edit?usp=sharing
+
+# Sealed Cases 
+* Docket clerk / clerk of court roles only have access to seal a case 
+* Sealed case is not visible in public search by name 
+* Sealed case is visible by public docket number search - with only docket number displayed 
