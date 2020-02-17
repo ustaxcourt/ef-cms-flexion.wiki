@@ -16,7 +16,7 @@ practitioner1@example.com
 seniorattorney1@example.com 
 
 ### Judge
-jArmen@example.com
+jarmen@example.com
 
 # External Accounts (for service emails) 
 
