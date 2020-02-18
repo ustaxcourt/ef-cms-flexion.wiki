@@ -20,13 +20,18 @@ jarmen@example.com
 
 # External Accounts (for service emails) 
 
-## Practitioner 
+## Gmail Login
 email: flexionustc@gmail.com
 pass: v@lu4werd!
 
+## Practitioner 
+email: flexionustc+practitioner@gmail.com
+pass: Testing1234$
+
 ## Petitioner 
 email: flexionustc+petitioner@gmail.com
-pw- Testing1234$
+pass: Testing1234$
 
+## Respondent
 email: flexionustc+respondent@gmail.com
-pw- Testing1234$
+pass: Testing1234$
