@@ -22,7 +22,6 @@ jarmen@example.com
 
 ## Gmail Login
 email: flexionustc@gmail.com
-pass: v@lu4werd!
 
 ## Practitioner 
 email: flexionustc+practitioner@gmail.com
