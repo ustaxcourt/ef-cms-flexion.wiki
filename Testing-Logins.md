@@ -21,7 +21,7 @@ jarmen@example.com
 # External Accounts (for service emails) 
 
 ## Gmail Login
-email: flexionustc@gmail.com
+[Gmail login credentials](https://docs.google.com/document/d/15-8vn7iSMBKAYKP0Auvp5NNmdCFRctvBt1VpwiggVBM/edit?usp=sharing)
 
 ## Practitioner 
 email: flexionustc+practitioner@gmail.com
