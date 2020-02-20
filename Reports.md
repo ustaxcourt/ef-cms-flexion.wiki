@@ -1,4 +1,3 @@
-# Deadlines 
 ## Deadlines Report 
 * Defaulted to today's date 
 * Deadline table is sorted by docket number (oldest to newest) 
