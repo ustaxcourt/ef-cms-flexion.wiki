@@ -114,13 +114,19 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 ## R
 * **Respondent** A defendant in a lawsuit. In our case, always the IRS. 
 ## S
-* ** Sealed Case** - 
+* ** Sealed Case** - a case that is restricted to the public; public users do not have access to view sealed cases; only parties associated with the case and internal users can view sealed case information
+ 
 * **Serve** - To deliver a document in a formal manner. Every time a party in a case files a document, it is served to all other parties in the case.
-* **Stipulated Decision** - 
+
 ## T
 
 * **Title** - See "case title."
+
+* **Trial Location** - the city a trial session is scheduled to take place; a case set for trial is also associated with a specific trial location 
+
 * **Trial Session** - A period of time (one week) in which a USTC judge and trail clerk will visit a city (trial location) and hold trial for cases. 
+
+* **Trial Term** - an approximate 3 month period of scheduled trial sessions; general terms are Winter, Spring, and Fall; only special trial sessions are scheduled during the Summer term 
 
 ## U
 ## V
