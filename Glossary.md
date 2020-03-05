@@ -47,6 +47,8 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 ## D
 
+* **Deadline** - 
+
 * **Docket Entry** - a single, unique line item on the Docket Record, including external filings, court-issued documents, or can be system generated 
 
 * **Docket Number** - A identification number assigned to a USTC case in XXXXX-YY format, including any applicable docket number suffix
