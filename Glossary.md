@@ -17,6 +17,8 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 * **Blocked Cases Report** - list of all blocked cases with a specific requested place of trial
  
 ## C
+* **Calendar Call** - Calendar call occurs on the first day of a trial session (normally Monday) and provides the Judge with the opportunity to ensure that all cases listed on the docket are ready for trial or other disposition. All parties are required to attend.
+
 * **Caption** — See "case caption."
 
 * **Case** - A dispute between two parties, in our case the petitioner and the IRS, that must be resolved by a judge
@@ -28,6 +30,8 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 * **CaseID** - Unique case ID only used by the system.
 
 * **Case Information Tab** - One of the tab options on the Case Detail page, displaying petition details such as Petition Details, Trial Information, and all Party Information 
+
+* **Case Inventory Report** - a list of all cases within the system, filterable by judge and with the ability to print 
 
 * **Case - Level Pending Messages** - Messages that have been added to a case but not yet completed
 
@@ -41,11 +45,19 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 * **Case Type** - the type of dispute/deficiency the petitioner is petitioning (e.g. Deficiency, Whistleblower, Surviving Spouse, etc.) 
 
+* **Certificate of Service** - A “Certificate of Service” is used to show that you have sent or delivered documents to another party, typically the opposing counsel. During the e-filing process, external parties are prompted to indicate whether their filing contains a Certificate of Service 
+
+* **Closed Trial Session** - trial session with no “Open cases (all cases are inactive) independent of date
+
 * **Consolidated Case** - a group of related cases with similar attributes that have been linked together to be treated as one; filings can be associated with one or multiple cases in the consolidated group
 
 * **Contact Primary (or Primary Contact)** - the first petitioner of record on a case 
 
 * **Contact Secondary (or Secondary Contact)** - the second petition of record on a case; applicable only to party type of Petitioner and Spouse / Petitioner and Deceased Spouse where the spouse is the secondary contact
+
+* **Court-Issued Document** - a document that is initiated by the Tax Court and is used to communicate information or request an action from a party; examples include Orders, Notices, and Opinions
+
+* **Coversheet** - a system generated first page applied to all externally filed documents at the time of submission (except paper Petition documents, where the coversheet is applied when served); the coversheet contains the Case Caption, Document Title, Received Date, Filed Date, Served Date, indication of a Certificate of Service (if applicable), Lodge date (if applicable), Mailing Date 
 
 ## D
 
@@ -69,6 +81,12 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 * **Document QC** - the process of quality control completed by the Petitions Section (for petition documents) and Docket Section (for all other filings); this process involves confirming the case and document information is accurate and allowable to be filed in the case  
 
+* **Document Type** - a unique, categorized description of a document; the document type is the foundation of the Document Title 
+
+* **Document Title** - the concatenated name of a document, including the document type, and any associated required fields based on document type; the document title is the linked portion of the Filings and Proceedings   
+
+* **Draft Document** - a court-issued document that has not been added to the Docket Record; draft documents can still be edited and signed/unsigned; they are accessible from the Draft Documents tab on the Case Detail screen
+
 ## E
 * **Electronic Filing (E-file)** - a document filed by a party through the EF-CMS system; these filings are routed to the Petitions Document QC Inbox (for petitions) or Docket Document QC Inbox (for all other documents) 
 
@@ -81,23 +99,36 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 ## F
 * **File** - verb. In our case, to submit a document to the court.
 
-* **Filed by** - 
+* **Filed by** - the party that filed a document 
+
 * **Filings** noun. Documents that have been submitted to the court. 
 
+* **Filing date** - the date a document/filing was submitted to the Tax Court
 
 ## G
 ## H
 ## I
+* **Index number** - unique, sequential number identifying the order docket entries were added to the docket record 
+
+* **IRS Attorney** - an attorney employed by the IRS and representing the IRS as the respondent in a case (Se also Respondent Counsel)
+
 ## J
+* **Judge's Note** - a note associated with an individual case; this note is only visible to the Judge who added it; and appears on the Case Detail screen as well as the Session Copy 
+
 ## K
 ## L
 * **Lead Case** - the case with the lowest docket number in a consolidated group of cases
+
+* **Lodged document** -  A lodged document is awaiting action by the judge to enact or refuse. This document can be submitted by an external party, will appear on the Docket Record, but will show "Lodged" on the coversheet and the Filings and Proceedings 
 
 ## M
 * **Mailing Date** - the date a paper document was postmarked/post-metered as visible on the original envelope; this is a required field for Petitions and optional for all other documents 
 
 ## N
+* **New Trial Session** - a trial session that has been created but not set 
+
 ## O
+* **Open Trial Session** - trial session that has been set and contains any “Open” cases independent of date
 
 ## P
 
@@ -105,30 +136,51 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 * **Party Type** - the type of petitioner creating a case 
 
+* **Pending document** - a document that requires an action/response, or any document that the Court wants to track; examples include Motions, Applications, etc. 
+
+* **Pending Report** - a list of all pending documents for all cases, which can be filtered by judge and printed 
+ 
 * **Petition** - The case-initiating document containing the petition form and IRS notice(s) submitted by the petitioner or practitioner and recorded as an entry in the Docket Record.
 
 * **Petitioner** - The taxpayer bringing a case before the Tax Court.
 
-* **Petitioner Counsel** - An attorney represents the petitioner in the case
+* **Petitioner Counsel** - An attorney/non-attorney admitted to the Tax Court who represents the petitioner in the case (see also Private Practitioner)
 
 * **Petitions Section** - Group of employees within the court that handles all incoming petitions. Sometimes referred to simply as "Petitions." 
 
 * **Practitioner** - The Tax Court is the only court that allows an individual who is not an attorney to represent a party in a case; therefore, the representation on both sides of a case are referred to as practitioners.  A private practitioner is the person representing the petitioner in the case. A practitioner representing the respondent is an IRS attorney.
 
+* **Practitioner Database** - a database containing all practitioners admitted to practice at the Tax Court, including both Private Practitioners and IRS Attorneys
+ 
 * **Preferred Trial Location** - the trial city requested by the petitioner to be the place of trial; this may differ from the final trial location 
+
+* **Printable Docket Record** - a print optimized PDF view of a case Docket Record, including party contact information
+
+* **Private Practitioner** - An attorney/non-attorney admitted to the Tax Court who represents the petitioner in the case (see also Private Practitioner)
 
 * **Procedure Type** - refers to the rules that will be adhered to during the course of a case; the Tax Court allows for regular and small tax case procedures, each with a different set of rules and requirements 
 
 * **Pro-Se Petitioner** - A citizen who submits a petition to the court without legal representation.
 
-
 ## Q
 ## R
 * **Respondent** A defendant in a lawsuit. In our case, always the IRS. 
+
+* **Respondent Counsel** - an attorney employed by the IRS and representing the IRS as the respondent in a case (Se also IRS Practitioner)
 ## S
 * ** Sealed Case** - a case that is restricted to the public; public users do not have access to view sealed cases; only parties associated with the case and internal users can view sealed case information
  
 * **Serve** - To deliver a document in a formal manner. Every time a party in a case files a document, it is served to all other parties in the case.
+
+* **Served Parties** - the parties who were served a filing; this is indicated on the docket record by P (Petitioner), R (Respondent), or B (Both)
+
+* **Service Stamp** - data that displays on the first page of a filing after service, indicating if the document was "Served" or "Entered and Served" and the date of service 
+
+* **Session Copy** - a list of all cases scheduled on a trial session, with abilities to filter by trial status, and add individual case notes; the Session Copy is independent of the standard Trial Session detail and is available to Judges, Chambers Administrators, and Trial Clerks only 
+
+* **Session Note** - A note that is associated with an individual Trial Session 
+
+* **Supporting Document** - a document that is filed in support of the primary document (examples include Affidavits, Memorandums, etc.); a supporting document can be filed by external parties in the same transaction as the primary document; each supporting document generates its own, individual docket entry 
 
 ## T
 
@@ -139,6 +191,8 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 * **Trial Session** - A period of time (one week) in which a USTC judge and trail clerk will visit a city (trial location) and hold trial for cases. 
 
 * **Trial Session Planning Report** - a report consisting of number of eligible small cases, number of eligible regular cases, whether a session was held in the previous 3 terms, and the judge assigned for each previous session for each trial location; this report is used to plan what trial locations need to be visited for an upcoming trial term; the Tax Court is required to hold a session at each trial location every year 
+
+* **Trial Status** - the status of an individual case on a trial session in regards to the likelihood of that case to actually be brought to trial; trial statuses are used for planning purposes for the Calendar Call and do not effect the Case Status 
 
 * **Trial Term** - an approximate 3 month period of scheduled trial sessions; general terms are Winter, Spring, and Fall; only special trial sessions are scheduled during the Summer term 
 
