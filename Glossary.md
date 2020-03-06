@@ -1,6 +1,8 @@
 Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_glossary.htm
 
 ## A
+* **Action/Status** - a part of a docket entry indicating what action (Granted, Denied, Order issued) was taken in response to that docket entry; also includes the date of the associated docket entry
+
 * **Activity Log** - cumulative log of all user-initiated activities in a case, including new filings, message forwarding (to/from users), edits made by users, and status changes 
 
 * **Associated Judge** - Judge assigned to this case. Defaults to Chief Judge 
@@ -47,7 +49,9 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 ## D
 
-* **Deadline** - 
+* **Deadline** - case-level due date; deadlines are manually added and removed from a case; deadlines will add an automated block to prevent a case from being set for trial 
+
+* **Deadlines Report** - report inclusive of all case deadlines by a single date or date range 
 
 * **Docket Entry** - a single, unique line item on the Docket Record, including external filings, court-issued documents, or can be system generated 
 
@@ -69,12 +73,18 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 * **Electronic Filing (E-file)** - a document filed by a party through the EF-CMS system; these filings are routed to the Petitions Document QC Inbox (for petitions) or Docket Document QC Inbox (for all other documents) 
 
 * **Eligible Cases** - list of cases that are ready to be set for trial for a certain trial session; these cases have satisfied all the required criteria for eligibility and are in the case status of General Docket (At Issue) - Ready for Trial  
+
+* **Event Code** - alphanumeric Code associated with the event that resulted in this item being added to the Docket Record; each document type has a unique Event Code for reporting purposes 
  
 * **External filing (document)** - a document that is filed by a party on a case
 
 ## F
 * **File** - verb. In our case, to submit a document to the court.
+
+* **Filed by** - 
 * **Filings** noun. Documents that have been submitted to the court. 
+
+
 ## G
 ## H
 ## I
@@ -127,6 +137,8 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 * **Trial Location** - the city a trial session is scheduled to take place; a case set for trial is also associated with a specific trial location 
 
 * **Trial Session** - A period of time (one week) in which a USTC judge and trail clerk will visit a city (trial location) and hold trial for cases. 
+
+* **Trial Session Planning Report** - a report consisting of number of eligible small cases, number of eligible regular cases, whether a session was held in the previous 3 terms, and the judge assigned for each previous session for each trial location; this report is used to plan what trial locations need to be visited for an upcoming trial term; the Tax Court is required to hold a session at each trial location every year 
 
 * **Trial Term** - an approximate 3 month period of scheduled trial sessions; general terms are Winter, Spring, and Fall; only special trial sessions are scheduled during the Summer term 
 
