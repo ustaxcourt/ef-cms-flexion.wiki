@@ -103,7 +103,7 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 * **Petitions Section** - Group of employees within the court that handles all incoming petitions. Sometimes referred to simply as "Petitions." 
 
-* **Practitioner** - An attorney who practices within the Tax Court; they may be representing the petitioner or the respondent (IRS) 
+* **Practitioner** - The Tax Court is the only court that allows an individual who is not an attorney to represent a party in a case; therefore, the representation on both sides of a case are referred to as practitioners.  A private practitioner is the person representing the petitioner in the case. A practitioner representing the respondent is an IRS attorney.
 
 * **Preferred Trial Location** - the trial city requested by the petitioner to be the place of trial; this may differ from the final trial location 
 
