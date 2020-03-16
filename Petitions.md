@@ -40,3 +40,9 @@
 
 **Docket Record**
 * Both paper and electronic - date that shows on the docket record is the Filed Date (edited) 
+
+# IRS Superuser 
+* after a Petition has been served, the case is automatically associated to the IRS Superuser role 
+* IRS Superuser role has full access to all cases within the system 
+* IRS Superuser does not display as Respondent Counsel in any associated cases 
+
