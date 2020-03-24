@@ -6,9 +6,14 @@ https://drive.google.com/open?id=1iapbWu6FFk6jWUdZyO_E4MUrwBpk0S9VCfhs_04yWJ0
 
 # System user flows
 
-These document the user flow of the new system we are building. It's a work-in-progress, that's updated to include the new workflows that we developed during that sprint. 
+These document the user flow of the new system we are building. It's a work-in-progress, that's updated to include the new workflows that we developed. 
 
-https://www.lucidchart.com/invitations/accept/3548e4bf-2677-43ba-9707-c8ee797381eb
+## Court-Issued Orders/Notices User Flows 
+https://www.lucidchart.com/invitations/accept/aff34e34-75ad-487f-8993-db7791a47698
+
+## Messaging User Flows 
+https://www.lucidchart.com/invitations/accept/e5ba5b28-1357-4b35-a1bc-465f5946dad3
+
 
 # User roles and permissions
 
