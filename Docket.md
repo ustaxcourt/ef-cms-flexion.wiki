@@ -46,3 +46,5 @@
 # Add Docket Entries - Internal Paper Filings 
 * Document type select component - user can enter in the event code or document title; matching event codes should be listed first in results 
 
+# Edit Docket Entries - (Docket Clerk Only)
+ 
