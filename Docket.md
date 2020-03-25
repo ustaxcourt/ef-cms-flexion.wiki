@@ -47,4 +47,9 @@
 * Document type select component - user can enter in the event code or document title; matching event codes should be listed first in results 
 
 # Edit Docket Entries - (Docket Clerk Only)
+* A docket clerk has the ability to update the docket record with/without adding a change of docket entry addition
+* Edit links appear at the far right of the docket record table for each QC completed document
+* When the Docket clerk clicks on the edit link on a document the document entry edit page displays with 3 tabs document info, service and actions.
+* If document name, COS, Filed vs Lodged are changed, and/or add additional information 1 is added a notice of docket change is added to the docket record and a new coversheet is created to go on top of the old coversheet on the updated document. 
+* When other changes are made no change of docket record is issued but original coversheet is updated as needed.
  
