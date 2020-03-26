@@ -1,4 +1,4 @@
-### [Content Strategy & Style Guide](https://github.com/flexion/ef-cms/wiki/Content-Strategy-&-Style-Guide)
+### [Content Strategy & Style Guide]
 
 ### [Glossary](https://github.com/flexion/ef-cms/wiki/Glossary) 
 
@@ -17,7 +17,7 @@
    * QC document
    * Edit docket record
    * Adding docket entries 
-* [Court-Issued Documents] (https://github.com/flexion/ef-cms/wiki/Court-Issued-Documents) 
+* [Court Issued Documents](https://github.com/flexion/ef-cms/wiki/Court-Issued-Documents)
    * Orders/Notices
       * Create order or notice 
       * Add Signatures 
