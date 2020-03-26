@@ -17,7 +17,7 @@
    * QC document
    * Edit docket record
    * Adding docket entries 
-* Court-Issued Documents 
+* [Court-Issued Documents] (https://github.com/flexion/ef-cms/wiki/Court-Issued-Documents) 
    * Orders/Notices
       * Create order or notice 
       * Add Signatures 
