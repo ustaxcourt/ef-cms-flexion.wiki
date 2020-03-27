@@ -17,8 +17,10 @@ https://www.lucidchart.com/invitations/accept/aff34e34-75ad-487f-8993-db7791a476
 ## Messaging User Flows 
 https://www.lucidchart.com/invitations/accept/e5ba5b28-1357-4b35-a1bc-465f5946dad3
 
+## Add Docket Entry (Externally Filed Paper Documents)
+https://www.lucidchart.com/invitations/accept/274f4958-92c5-4d5f-9e20-b75ef92ba74a
 
-# User roles and permissions
+# Roles and permissions
 
 This documents the different system roles and what people in those roles can see and do. One tab details functional permission-based features, while the other details what metadata each role can see within the case detail. 
 
