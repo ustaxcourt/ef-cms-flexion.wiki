@@ -43,8 +43,10 @@
 ## Docket Section Document QC - View for Other Court Users  
 * Docket Section Document QC inbox is visible to all court users except the Petitions Section. Court users outside of the Docket section see a variation of the Docket Document QC inbox 
 
-# Add Docket Entries - Internal Paper Filings 
+# Add Docket Entries - External Paper Filings 
+* See [Add Docket Entry - Externally Filed Paper Documents User Flow ](https://www.lucidchart.com/invitations/accept/274f4958-92c5-4d5f-9e20-b75ef92ba74a)
 * Document type select component - user can enter in the event code or document title; matching event codes should be listed first in results 
+
 
 # Edit Docket Entries - (Docket Clerk Only)
 * A docket clerk has the ability to update the docket record with/without adding a change of docket entry addition
