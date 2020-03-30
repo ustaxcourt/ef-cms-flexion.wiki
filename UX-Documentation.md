@@ -12,7 +12,9 @@ These document the user flow of the new system we are building. It's a work-in-p
 https://www.lucidchart.com/invitations/accept/fe5aa2db-f488-4709-a282-9e66614ab58d
 
 ## Court-Issued Orders/Notices User Flows 
-https://www.lucidchart.com/invitations/accept/aff34e34-75ad-487f-8993-db7791a47698
+* [Create and Save Order/Notice](https://www.lucidchart.com/invitations/accept/aff34e34-75ad-487f-8993-db7791a47698)
+
+* [Add Docket Entry and Serve - Court-Issued Documents](https://www.lucidchart.com/invitations/accept/aff34e34-75ad-487f-8993-db7791a47698)
 
 ## Messaging User Flows 
 https://www.lucidchart.com/invitations/accept/e5ba5b28-1357-4b35-a1bc-465f5946dad3
