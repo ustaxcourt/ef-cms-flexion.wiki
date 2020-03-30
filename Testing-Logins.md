@@ -34,3 +34,7 @@ pass: Testing1234$
 ## Respondent
 email: flexionustc+respondent@gmail.com
 pass: Testing1234$
+
+## IRS Super User 
+email:  service.agent.test@irs.gov 
+pass: Testing1234$
