@@ -10,7 +10,10 @@ petitionsclerk1@example.com
 docketclerk1@example.com 
 
 ### Practitioner
-practitioner1@example.com 
+privatePractitioner1@example.com 
+
+### IRS Attorney 
+irsPractitioner1@example.com
 
 ### Sr Attorney
 seniorattorney1@example.com 
