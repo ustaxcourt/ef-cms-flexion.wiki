@@ -8,19 +8,27 @@ https://drive.google.com/open?id=1iapbWu6FFk6jWUdZyO_E4MUrwBpk0S9VCfhs_04yWJ0
 
 These document the user flow of the new system we are building. It's a work-in-progress, that's updated to include the new workflows that we developed. 
 
-## Create a New Case (Paper Petition) 
-https://www.lucidchart.com/invitations/accept/fe5aa2db-f488-4709-a282-9e66614ab58d
+## [Create a New Case (Paper Petition)](https://www.lucidchart.com/invitations/accept/fe5aa2db-f488-4709-a282-9e66614ab58d)
 
-## Court-Issued Orders/Notices User Flows 
-* [Create and Save Order/Notice](https://www.lucidchart.com/invitations/accept/aff34e34-75ad-487f-8993-db7791a47698)
+## [Create and Save Order/Notice](https://www.lucidchart.com/invitations/accept/aff34e34-75ad-487f-8993-db7791a47698)
 
+## Add Docket Entry User Flows 
 * [Add Docket Entry and Serve - Court-Issued Documents](https://www.lucidchart.com/invitations/accept/aff34e34-75ad-487f-8993-db7791a47698)
+* [Add Docket Entry - Externally Filed Paper Documents](https://www.lucidchart.com/invitations/accept/274f4958-92c5-4d5f-9e20-b75ef92ba74a)
 
-## Messaging User Flows 
-https://www.lucidchart.com/invitations/accept/e5ba5b28-1357-4b35-a1bc-465f5946dad3
+## [Messaging User Flows ](https://www.lucidchart.com/invitations/accept/e5ba5b28-1357-4b35-a1bc-465f5946dad3)
+Includes:
+* Create New Message 
+* Reply/Forward/Complete Message 
+* Create Order from Message 
+* Take Action on Document from Message 
+* Complete and Send Message from QC 
 
-## Add Docket Entry (Externally Filed Paper Documents)
-https://www.lucidchart.com/invitations/accept/274f4958-92c5-4d5f-9e20-b75ef92ba74a
+## [Trial Session User Flows ](https://www.lucidchart.com/invitations/accept/4d470f04-7511-4e1a-8fea-c85cf2e457c5)
+Includes:
+* Create Trial Session 
+* QC Eligible Cases 
+* Set Calendar  
 
 # Roles and permissions
 
