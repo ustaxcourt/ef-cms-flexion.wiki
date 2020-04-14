@@ -5,6 +5,10 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 * **Activity Log** - cumulative log of all user-initiated activities in a case, including new filings, message forwarding (to/from users), edits made by users, and status changes 
 
+* **admissionDate** - The date the practitioner was admitted to the Tax Court bar.
+
+* **admissionStatus** - The Tax Court bar admission status for the practitioner.
+
 * **Associated Judge** - Judge assigned to this case. Defaults to Chief Judge 
 
 * **Automatic Block** - Case is temporarily blocked from trial due to a pending item or due date.
@@ -12,6 +16,10 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 * **Audit Log** - Cumulative log of all activity in a case, including user and system generated changes, filings, message forwarding, edits, status changes. 
 
 ## B
+* **Bar number** - A unique identifier comprising of the practitioner initials, date, and series number
+
+* **birthYear** - The year the practitioner was born.
+
 * **Block** - Case is prevented from being set for trial. Case will not display as eligible for upcoming trial sessions and cannot be manually added to a trial session until block is removed (See also Automatic Block)
   
 * **Blocked Cases Report** - list of all blocked cases with a specific requested place of trial
@@ -92,6 +100,8 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 * **Eligible Cases** - list of cases that are ready to be set for trial for a certain trial session; these cases have satisfied all the required criteria for eligibility and are in the case status of General Docket (At Issue) - Ready for Trial  
 
+* **employer** - The employer designation for the practitioner.
+
 * **Event Code** - alphanumeric Code associated with the event that resulted in this item being added to the Docket Record; each document type has a unique Event Code for reporting purposes 
  
 * **External filing (document)** - a document that is filed by a party on a case
@@ -105,6 +115,7 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 * **Filing date** - the date a document/filing was submitted to the Tax Court
 
+* **firmName** - The firm name for the practitioner.
 ## G
 ## H
 ## I
@@ -130,6 +141,8 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 ## O
 * **Open Trial Session** - trial session that has been set and contains any “Open” cases independent of date
 
+* **originalBarState** - The state in which the practitioner passed their bar examination.
+
 ## P
 
 * **Paper Petition** - a petition that has been received by the Court in physical paper 
@@ -152,6 +165,8 @@ Court's Glossary of USTC Terminology: https://www.ustaxcourt.gov/taxpayer_info_g
 
 * **Practitioner Database** - a database containing all practitioners admitted to practice at the Tax Court, including both Private Practitioners and IRS Attorneys
  
+* **practitionerType** - The type of practitioner - either Attorney or Non-Attorney.
+
 * **Preferred Trial Location** - the trial city requested by the petitioner to be the place of trial; this may differ from the final trial location 
 
 * **Printable Docket Record** - a print optimized PDF view of a case Docket Record, including party contact information
