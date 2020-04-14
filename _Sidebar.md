@@ -60,3 +60,5 @@
 * [External Filings](https://github.com/flexion/ef-cms/wiki/External-Filings)
 
 #### [Search](https://github.com/flexion/ef-cms/wiki/Search) 
+
+#### [Practitioner Database](https://github.com/flexion/ef-cms/wiki/Practitioner-Database)
