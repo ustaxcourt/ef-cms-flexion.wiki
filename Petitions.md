@@ -6,9 +6,6 @@
 ## QC Icons 
 ### Petitions
 * If Unread - Bold with closed envelope icon
-* If Recalled - Red clock icon
-* If Recalled and Unread - Red clock icon and bold
-* If Batched for IRS - Yellow clock
 * If Unassigned - Yellow question mark
 
 
