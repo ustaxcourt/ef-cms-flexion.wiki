@@ -14,7 +14,7 @@
 * Petition is filed electronically, shows in Section Inbox and as unassigned
 * Petition gets assigned to clerk, shows up in clerk’s Inbox, and in Section Inbox with clerk assigned
 
-### Entering Paper petitions
+## Entering Paper petitions
 
 * Petition can also be sent in via paper, Petitions clerk enters the data sent by petitioner 
 * Petition clerk enters date received (which becomes the Filed date) and they also enter the "mailed date" from the envelope (displays on cover sheet)
