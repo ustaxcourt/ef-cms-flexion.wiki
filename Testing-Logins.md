@@ -10,7 +10,7 @@ privatePractitioner1@example.com – privatePractitioner10@example.com
 irsPractitioner1@example.com – irsPractitioner10@example.com
 
 ### IRS Super User
-service.agent@example.com (IRS Superuser)
+service.agent.test@irs.gov (IRS Superuser)
 
 ### Petitions clerk
 petitionsclerk1@example.com – petitionsclerk5@example.com
