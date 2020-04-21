@@ -1,4 +1,7 @@
 # Document Detail Page 
+
+**Will be updated after redesign**
+
 ### Document Info Tab 
 * For the Petition document, the Document Info tab should be visible only when the case is in the following statuses: 
   * New - Fields are editable 
