@@ -1,7 +1,12 @@
 # Petitions QC
-* Petitions sort order
+**Petitions QC Inbox**
   * Inbox - oldest to newest by Received date 
-  * Served - newest to oldest by Served date 
+
+**Petitions QC In Progress**
+ * In Progress - to be added 
+ 
+**Petitions QC Served**
+ * Served - newest to oldest by Served date 
 
 ## QC Icons 
 ### Petitions
@@ -108,7 +113,7 @@
 * Is required 
 
 **STIN**
-* Is required
+* Is optional for paper-filed petitions
 
 **RQT** 
 * Is required IF Trial location field is selected 
@@ -120,11 +125,10 @@
 
 # Paper Petitions 
 
-
 #### Received Date and Filing Date 
 **Paper**
 * When a court user is uploading a peper document, they're asked to put ina  received date. That received date entered should be saved as both the received date and the filed date or lodged date, depending on what the user selects.
-* Recieved date and filed date both show up on the cover sheet.
+* Received date and filed date both show up on the cover sheet.
 * If the user then edits the date on the docket record (this story), the filed date or lodged date updates on the backend and a new cover sheet is generated that has the original received date and the new filed or lodged date.
 
 **Electronic**
