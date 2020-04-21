@@ -8,7 +8,7 @@
 
 # Roles 
 ### Internal User Roles
-
+* To be added 
 ### External (Party) Roles
 **IRS Super User**
 * IRS Super User role is associated with every case in the system once the Petition is served to the IRS
