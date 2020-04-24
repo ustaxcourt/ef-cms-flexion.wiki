@@ -1,4 +1,4 @@
-## QC Flow for Docket 
+## Document QC Inbox and Assignment 
 * All new external filings after the Petition is served to IRS appear in the Docket Section Document QC as unassigned
 * Document gets assigned to clerk, shows up in clerk’s Inbox and in Section Inbox as assigned to clerk
 * If Clerk performs QC action but does not complete/save, document is moved to In progress tab
