@@ -13,8 +13,8 @@
    * Create and QC paper case 
    * Electronic QC
    * Sent to IRS 
-* [Docket ](https://github.com/flexion/ef-cms/wiki/Docket) 
-   * QC document
+* [Docket (General)](https://github.com/flexion/ef-cms/wiki/Docket) 
+   * [Docket Document QC Process](https://github.com/flexion/ef-cms/wiki/Docket-Document-QC-Process)
    * Edit docket record
    * Adding docket entries 
 * [Court Issued Documents](https://github.com/flexion/ef-cms/wiki/Court-Issued-Documents)
