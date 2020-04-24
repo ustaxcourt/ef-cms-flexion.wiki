@@ -8,12 +8,28 @@
 
 # Roles 
 ### Internal User Roles
-* To be added 
+* Petitions/calendar clerk
+* Docket Clerk
+* Admissions Clerk (aka Admissions) 
+* ADC (previously known as SeniorAttorney)
+* Judge
+* Chambers
+* Clerk of the Court
+* Trial Clerk
+
+
 ### External (Party) Roles
 **IRS Super User**
 * IRS Super User role is associated with every case in the system once the Petition is served to the IRS
 * email account associated with role:  service.agent.test@irs.gov 
 * IRS Super User does not display under Respondent counsel on Case Detail 
+
+**IRS Practitioners**
+
+**Private Practitioners**
+
+**Petitioner**
+
 
 **Public Users**
 
