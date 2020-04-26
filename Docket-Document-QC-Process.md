@@ -1,6 +1,14 @@
 ## Document QC Inbox and Assignment 
 * All new external filings after the Petition is served to IRS appear in the Docket Section Document QC as unassigned
 * Document gets assigned to clerk, shows up in clerk’s Inbox and in Section Inbox as assigned to clerk
+
+## Edits to Document During QC 
+
+## Completing QC 
+**Filing Status**
+* If clerk edits filing status (Lodged vs. Filed), a new cover sheet will be generated with updated information 
+
+
 * If Clerk performs QC action but does not complete/save, document is moved to In progress tab
 * Clerk performs QC action and completes, document is moved to Processed tab (Document can stay in Processed tab for 7 days)
 * Clerk can complete and send message to another user.
