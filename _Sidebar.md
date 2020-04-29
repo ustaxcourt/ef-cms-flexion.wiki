@@ -15,7 +15,7 @@
    * Sent to IRS 
 * [Docket (General)](https://github.com/flexion/ef-cms/wiki/Docket) 
    * [Docket Document QC Process](https://github.com/flexion/ef-cms/wiki/Docket-Document-QC-Process)
-   * Edit docket record
+   * [Edit Docket Entry](https://github.com/flexion/ef-cms/wiki/Edit-Docket-Record)
    * Adding docket entries 
 * [Court Issued Documents](https://github.com/flexion/ef-cms/wiki/Court-Issued-Documents)
    * Orders/Notices
