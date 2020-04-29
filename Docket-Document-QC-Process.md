@@ -42,7 +42,7 @@
 * Clerk performs QC action and completes, document is moved to Processed tab (Document can stay in Processed tab for 7 days)
 * Once a Document has been Qc’d the docket clerk’s name and date the document was QC’d will display on the document info page.
 
-*On Complete**
+**On Complete**
 * User is navigated back to My Document QC > Inbox with success message displayed 
 
 **On Complete and Send Message**
