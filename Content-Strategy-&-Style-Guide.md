@@ -23,10 +23,7 @@ Use plain language for error messages, alerts, and instructions so users can cle
 
 # Printable PDFs 
 
-### Primary Header 
-H1- Nimbus Roman, 14, Bold
-
-
+* Styles for Headers, Body Content, and Footers for Printable PDFs - https://www.figma.com/file/IKowSi04TMyGF0bpcKMaGm/USTC-Web-Style-Guide?node-id=0%3A1
 
 # Success and error messages
 
