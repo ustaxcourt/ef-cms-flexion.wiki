@@ -18,10 +18,7 @@
    * [Edit Docket Entry](https://github.com/flexion/ef-cms/wiki/Edit-Docket-Record)
    * [Add Docket Entry - Externally Filed Documents](https://github.com/flexion/ef-cms/wiki/Add-Docket-Entry---Externally-Filed-Documents)
 * [Court Issued Documents](https://github.com/flexion/ef-cms/wiki/Court-Issued-Documents)
-   * Orders/Notices
-      * Create order or notice 
-      * Add Signatures 
-      * Adding Docket Entries for Orders/Notices 
+* [Creating, Signing, and Saving Orders and Notices](https://github.com/flexion/ef-cms/wiki/Orders-and-Notices)   * Adding Docket Entries for Orders/Notices 
    * Upload PDF 
 * [Service](https://github.com/flexion/ef-cms/wiki/Service) 
 * Deadlines 
