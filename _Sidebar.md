@@ -23,7 +23,7 @@
    * [Add Docket Entry - Court-Issued Documents](https://github.com/flexion/ef-cms/wiki/Add-Docket-Entry---Court-Issued-Documents)
 * [System-generated Notices](https://github.com/flexion/ef-cms/wiki/System-Generated-Notices)
 * [Service](https://github.com/flexion/ef-cms/wiki/Service) 
-* Deadlines 
+* [Deadlines](https://github.com/flexion/ef-cms/wiki/Deadlines)
 * [Reports](https://github.com/flexion/ef-cms/wiki/Reports)
    * Blocked cases report
    * Deadlines
