@@ -13,5 +13,5 @@
 * Cases with open deadlines will display on the Blocked Cases Report with a reason of "Due Date" 
 
 # Deadlines Reporting
-* All deadlines are visible by date or date range on the Deadlines Report 
+* All deadlines are visible by date or date range on the [Deadlines Report](https://github.com/flexion/ef-cms/wiki/Reports)
 
