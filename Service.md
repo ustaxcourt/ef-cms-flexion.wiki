@@ -1,3 +1,6 @@
+# Service email 
+* Petitioners and practitioners are electronically served to the email they used during their CMS account creation 
+
 # Service preferences / indicator 
 * each party on a case has a service preference, including counsel: electronic, paper, or none 
 
