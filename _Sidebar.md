@@ -25,11 +25,6 @@
 * [Service](https://github.com/flexion/ef-cms/wiki/Service) 
 * [Deadlines](https://github.com/flexion/ef-cms/wiki/Deadlines)
 * [Reports](https://github.com/flexion/ef-cms/wiki/Reports)
-   * Blocked cases report
-   * Deadlines
-   * Pending report (system wide and docket specific - 2 reports) 
-   * Trial session planning
-
 * [Calendar](https://github.com/flexion/ef-cms/wiki/Calendar) 
   * Create Trial Session 
   * QC of Eligible Cases 
