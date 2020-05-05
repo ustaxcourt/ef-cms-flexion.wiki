@@ -26,7 +26,7 @@
 * [Deadlines](https://github.com/flexion/ef-cms/wiki/Deadlines)
 * [Reports](https://github.com/flexion/ef-cms/wiki/Reports)
 * [Calendar](https://github.com/flexion/ef-cms/wiki/Calendar) 
-  * Create Trial Session 
+  * [Creating and Managing Trial Sessions](https://github.com/flexion/ef-cms/wiki/Creating-and-Managing-Trial-Sessions) 
   * QC of Eligible Cases 
   * Setting the Calendar 
   * Manually Adding Case to Trial Session 
