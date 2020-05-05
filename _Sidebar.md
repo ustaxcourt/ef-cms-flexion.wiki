@@ -27,8 +27,8 @@
 * [Reports](https://github.com/flexion/ef-cms/wiki/Reports)
 * [Calendar](https://github.com/flexion/ef-cms/wiki/Calendar) 
   * [Creating and Managing Trial Sessions](https://github.com/flexion/ef-cms/wiki/Creating-and-Managing-Trial-Sessions) 
-* [Setting a Case for Trial](https://github.com/flexion/ef-cms/wiki/Setting-a-Case-for-Trial)
-
+  * [Setting a Case for Trial](https://github.com/flexion/ef-cms/wiki/Setting-a-Case-for-Trial)
+  * [Blocking a Case from Trial](https://github.com/flexion/ef-cms/wiki/Blocking-a-Case-from-Trial)
   * Judges 
     * Dashboard  
     * Judge's Working Copy 
