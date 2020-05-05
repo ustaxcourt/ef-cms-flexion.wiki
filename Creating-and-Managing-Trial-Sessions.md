@@ -17,3 +17,5 @@
 * Trial session details can be edited anytime before the Start Date of the session
 * Trial session can be deleted before the calendar has been set ; cannot be deleted once calendar is set
 
+## Closing a Trial session 
+* When all cases on a trial session are moved to "Inactive" state, the trial session automatically becomes Closed and is displayed on the Closed tab 
