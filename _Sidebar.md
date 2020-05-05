@@ -29,8 +29,7 @@
   * [Creating and Managing Trial Sessions](https://github.com/flexion/ef-cms/wiki/Creating-and-Managing-Trial-Sessions) 
   * [Setting a Case for Trial](https://github.com/flexion/ef-cms/wiki/Setting-a-Case-for-Trial)
   * [Blocking a Case from Trial](https://github.com/flexion/ef-cms/wiki/Blocking-a-Case-from-Trial)
-  * [Judge's Trial Session Working Copy](https://github.com/flexion/ef-cms/wiki/Judge's-Trial-Session-Working-Copy) 
-  * [Trial Clerk's Trial Session Working Copy](https://github.com/flexion/ef-cms/wiki/Trial-Clerk's-Trial-Session-Working-Copy) 
+  * [Trial Session Working Copy ](https://github.com/flexion/ef-cms/wiki/Trial-Session-Working-Copy)
 
 * [Case Detail](https://github.com/flexion/ef-cms/wiki/Case-Detail) 
   * [Docket Record](https://github.com/flexion/ef-cms/wiki/Docket-Record) 
