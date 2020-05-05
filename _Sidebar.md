@@ -27,15 +27,8 @@
 * [Reports](https://github.com/flexion/ef-cms/wiki/Reports)
 * [Calendar](https://github.com/flexion/ef-cms/wiki/Calendar) 
   * [Creating and Managing Trial Sessions](https://github.com/flexion/ef-cms/wiki/Creating-and-Managing-Trial-Sessions) 
-  * QC of Eligible Cases 
-  * Setting the Calendar 
-  * Manually Adding Case to Trial Session 
-  * Set Case as High Priority 
-  * Blocking Cases 
-    * Manual Blocks 
-    * System Blocks 
-  * Closing Trial Sessions
-  
+* [Setting a Case for Trial](https://github.com/flexion/ef-cms/wiki/Setting-a-Case-for-Trial)
+
   * Judges 
     * Dashboard  
     * Judge's Working Copy 
