@@ -38,7 +38,7 @@
   * Assigned Judge 
 
 * [Document Detail](https://github.com/flexion/ef-cms/wiki/Document-Detail)
-
+* [Sealed Cases](https://github.com/flexion/ef-cms/wiki/Sealed-Cases)
 #### Petitioners 
 * [External Filings](https://github.com/flexion/ef-cms/wiki/External-Filings)
 
