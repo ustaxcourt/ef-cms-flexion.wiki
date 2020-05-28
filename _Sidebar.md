@@ -37,7 +37,7 @@
   * Editing Case Caption and Case Status
   * Assigned Judge 
 
-* Correspondence 
+* [Correspondence](https://github.com/flexion/ef-cms/wiki/Correspondence)
 
 * [Document Detail](https://github.com/flexion/ef-cms/wiki/Document-Detail)
 * [Sealed Cases](https://github.com/flexion/ef-cms/wiki/Sealed-Cases)
