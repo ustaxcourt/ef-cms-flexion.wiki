@@ -30,7 +30,7 @@
   * [Setting a Case for Trial](https://github.com/flexion/ef-cms/wiki/Setting-a-Case-for-Trial)
   * [Blocking a Case from Trial](https://github.com/flexion/ef-cms/wiki/Blocking-a-Case-from-Trial)
   * [Trial Session Working Copy ](https://github.com/flexion/ef-cms/wiki/Trial-Session-Working-Copy)
-  * [Consolidated Cases] (https://github.com/flexion/ef-cms/wiki/Consolidated-Cases)
+  * [Consolidated Cases](https://github.com/flexion/ef-cms/wiki/Consolidated-Cases)
 * [Case Detail](https://github.com/flexion/ef-cms/wiki/Case-Detail) 
   * [Docket Record](https://github.com/flexion/ef-cms/wiki/Docket-Record) 
   * Case Notes 
