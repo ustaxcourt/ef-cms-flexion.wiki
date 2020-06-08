@@ -35,9 +35,8 @@
   * Case Notes 
   * Editing Case Caption and Case Status
   * Assigned Judge 
-
-* [Correspondence](https://github.com/flexion/ef-cms/wiki/Correspondence)
 * [Consolidated Cases](https://github.com/flexion/ef-cms/wiki/Consolidated-Cases)
+* [Correspondence](https://github.com/flexion/ef-cms/wiki/Correspondence)
 * [Document Detail](https://github.com/flexion/ef-cms/wiki/Document-Detail)
 * [Sealed Cases](https://github.com/flexion/ef-cms/wiki/Sealed-Cases)
 #### Petitioners 
