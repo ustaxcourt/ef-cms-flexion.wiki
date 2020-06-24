@@ -20,6 +20,11 @@
 * Section Document QC inbox does not indicate unread messages 
 * Message count shown on Section QC should be number of TOTAL messages in box
 
+##Stricken Documents
+* Docket Clerk can "strike" [this is a term of art at the Court] an item from the docket record
+* When the item has been stricken, it remains on the docket record with the date and notice of proceedings crossed out and (STRICKEN)" in parens is at the end
+* Once an item is stricken, the document is still viewable to all Court personnel (hyperlink still active crossed out and no underline), but is not visable to parties or public (no hyperlink)
+
 * A document that has not been QC'd line will be bold and there will be a red star icon next to the docket record on the docket page
 
 ## High Priority QC Items 
