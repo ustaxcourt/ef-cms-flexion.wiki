@@ -9,6 +9,9 @@
   * Recalled - Fields are editable 
 In all other case statuses, the Document Info tab should be hidden 
 
+### Document Detail View
+* Document detail view displays Filed Date, Served date and for sealed documents (legacy migration) “Sealed in Blackstone”
+
 ### Document Detail - Messages 
 * All messages include options to View History, Complete, and Sent EXCEPT for the initial petition message, which does not have the option to Complete or Send 
 * When the batch process runs and case status is updated to General Docket, the petition message thread is completed, and is visible on the Completed tab on the Document Detail page
