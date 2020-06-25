@@ -53,9 +53,75 @@
 
 #### Consolidated Cases 
 
+
+#### Statistics
+
 #### Petitioner 
+* Petitioner tab consists of multiple tiles
+     * Petitioner Contact info
+     * Spouse Contact Info (when available)
+     * Petitioner's Council
+       - Petitioners Counsel information listed
+       - Add council functionality  to search for and add a respondent council
+       - Edit functionality available to internal court users
+       - Petitioner's Council Mapping:
+         [name][barnumber] (RT6789)
+         [address1]
+         [address2]
+         [address3]
+         [city], [state] [postalCode]
+         [phone number] 
+         Service email
+         [Service Preference]
+         Representing
+         [petitioner]
 
+     * Other Petitioners
+        - Petitioner Contact tile size spans full width when no spouse contact available
+        - displays under the main petitioner contact tile
+        - Can display 4 contacts across if available
+        - View additional Petitioners link will expand the other petitioner info tile to display the rest of the other petitioners if available
+        -  When the other petitioner info tile is expanded view additional petitioners link changes to Hide Additional petitioners
+        - MAPPING:
+          [c/o][additionalName],  
+          [title]
+          [address1]
+          [address2]
+          [address3]
+          [city], [state] [postalCode]
+          [phone number] 
+          [Service email]
+          [Service Preference]
 
+#### Respondent
+* Respondent Counsel information listed
+* Add council functionality  to search for and add a respondent council
+* Edit functionality available to internal court users
+* Respondent Mapping:
+   [name][barnumber] (RT6789)
+   [address1]
+   [address2]
+   [address3]
+   [city], [state] [postalCode]
+   [phone number] 
+   [Service email]
+   [Service Preference]     
+
+#### 3rd Party 
+* The Court has two specific instances where it allows a 3rd parties to join a case -- intervenors and participants. They are treated as parties, but are NOT a petitioner or respondent.
+ * This tab will only display when there is a 3rd party to the case
+* 3rd party mapping: MAPPING:
+   [3rdPartyname],
+   [title] title displayed (Intervenor or Participant)
+   [address1]
+   [address2]
+   [address3]
+   [city], [state] [postalCode]
+   [phone number] 
+   [Service email]
+   [Service Preference]
+
+There cannot be more than one intervenor, but there could be more than one participant.
 
 ## Notes 
 
