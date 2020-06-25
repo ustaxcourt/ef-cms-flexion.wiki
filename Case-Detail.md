@@ -51,7 +51,7 @@
   * Scheduled - case is on the eligible list for a trial session that has not yet been set 
   * Calendared - case is on a trial session 
 
-#### Consolidated Cases 
+#### [Consolidated  Cases](https://github.com/flexion/ef-cms/wiki/Consolidated-Cases) 
 
 
 #### [Statistics](https://github.com/flexion/ef-cms/blob/develop/wikiwiki/Statistics.md)
