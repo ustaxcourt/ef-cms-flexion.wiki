@@ -59,7 +59,27 @@
 #### Petitioner 
 * Petitioner tab consists of multiple tiles
      * Petitioner Contact info
+       - 2 column layout
+       - Party type [partytype]
+       - Petitioner Mapping:
+         [name]
+         [address1]
+         [address2]
+         [address3]
+         [city], [state] [postalCode]
+         [phone number] 
+         Service email
+         [Service Preference]
      * Spouse Contact Info (when available)
+       - Petitioner Mapping:
+         [name]
+         [address1]
+         [address2]
+         [address3]
+         [city], [state] [postalCode]
+         [phone number] 
+         Service email
+         [Service Preference]
      * Petitioner's Council
        - Petitioners Counsel information listed
        - Add council functionality  to search for and add a respondent council
