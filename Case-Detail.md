@@ -142,9 +142,13 @@
    [Service Preference]
 * Cannot be more than one intervenor, but there could be more than one participant.
 
-## Notes 
+## Notes
+**Case Notes
+* Case notes can be added/edited/deleted/viewed by all internal users
+* These are procedural notes related to the case
 
-
+**Judge's Notes
+* Judge's notes are visible only to the Judge who created the notes and their chambers
 
 # Sealed Cases 
 * Docket clerk / clerk of court roles only have access to seal a case 
