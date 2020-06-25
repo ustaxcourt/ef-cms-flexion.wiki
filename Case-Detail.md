@@ -54,7 +54,7 @@
 #### Consolidated Cases 
 
 
-#### Statistics
+#### [Statistics](https://github.com/flexion/ef-cms/blob/develop/wikiwiki/Statistics.md)
 
 #### Petitioner 
 * Petitioner tab consists of multiple tiles
