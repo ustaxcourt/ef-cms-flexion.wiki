@@ -127,11 +127,11 @@
    [Service email]
    [Service Preference]     
 
-#### 3rd Party 
+#### Other 
 * The Court has two specific instances where it allows a 3rd parties to join a case -- intervenors and participants. They are treated as parties, but are NOT a petitioner or respondent.
- * This tab will only display when there is a 3rd party to the case
-* 3rd party mapping: MAPPING:
-   [3rdPartyname],
+* When there is no Other filers in the case default message displays “There are no other filers in this case”
+* Other Filer Info mapping: MAPPING:
+   [otherFilername],
    [title] title displayed (Intervenor or Participant)
    [address1]
    [address2]
@@ -141,7 +141,7 @@
    [Service email]
    [Service Preference]
 
-There cannot be more than one intervenor, but there could be more than one participant.
+Cannot be more than one intervenor, but there could be more than one participant.
 
 ## Notes 
 
