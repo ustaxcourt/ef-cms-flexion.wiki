@@ -140,8 +140,7 @@
    [phone number] 
    [Service email]
    [Service Preference]
-
-Cannot be more than one intervenor, but there could be more than one participant.
+* Cannot be more than one intervenor, but there could be more than one participant.
 
 ## Notes 
 
