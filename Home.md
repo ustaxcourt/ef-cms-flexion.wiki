@@ -1,1 +1,3 @@
-Welcome to the ef-cms wiki!
+# Welcome to the ef-cms wiki!
+
+The ef-cms Wiki can be found at a new location: https://github.com/flexion/ef-cms/blob/develop/wikiwiki/README.md
